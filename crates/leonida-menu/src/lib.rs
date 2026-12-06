@@ -30,9 +30,13 @@ pub mod font;
 #[cfg(windows)]
 pub mod gdi;
 pub mod hotkeys;
+pub mod i18n;
 pub mod input;
 pub mod knobs;
 pub mod model;
+mod search;
+#[cfg(windows)]
+mod search_dialog;
 pub mod paint;
 pub mod peds;
 #[cfg(windows)]

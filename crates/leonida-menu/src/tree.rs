@@ -399,7 +399,7 @@ pub fn pages() -> Vec<Page> {
         "Player",
         vec![
             action("player.heal", "Heal", "Full health and vitals (the game's natives; the health cheat if they did not fill it).").new_test(),
-            toggle("player.god", "God mode", "You take no damage from anything. Hotkey Shift+F10 (VIper: F9).").new_test(),
+            toggle("player.god", "God mode", "You take no damage from anything. Hotkey Ctrl+Shift+F5 (VIper: F9).").new_test(),
             toggle("player.ammo", "Infinite ammo", "No reloading, and ammo never runs out.").new_test(),
             toggle("player.stamina", "Infinite stamina", "Sprint and swim without tiring."),
             toggle("player.fast_run", "Fast run", "Sprint half again as fast.").new_test(),
@@ -1277,7 +1277,7 @@ mod tests {
             b.set("settings.hotkeys", Value::None)
                 .unwrap()
                 .unwrap()
-                .contains("Shift+F10 invincible")
+                .contains("Ctrl+Shift+F5 invincible")
         );
     }
 

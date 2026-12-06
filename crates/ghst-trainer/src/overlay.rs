@@ -66,7 +66,8 @@ mod imp {
         CreateWindowExW, DefWindowProcW, DispatchMessageW, EnumWindows, GWL_EXSTYLE, GetClientRect,
         GetForegroundWindow, GetWindowLongW, GetWindowThreadProcessId, IsIconic, IsWindow,
         IsWindowVisible, MSG, PM_REMOVE, PeekMessageW, RegisterClassW, SW_HIDE, SW_SHOWNOACTIVATE,
-        ShowWindow, TranslateMessage, ULW_ALPHA, UpdateLayeredWindow, WNDCLASSW, WS_EX_LAYERED,
+        ShowWindow, SetWindowPos, HWND_TOPMOST, SWP_NOACTIVATE, SWP_NOMOVE, SWP_NOSIZE,
+        TranslateMessage, ULW_ALPHA, UpdateLayeredWindow, WNDCLASSW, WS_EX_LAYERED,
         WS_EX_NOACTIVATE, WS_EX_TOOLWINDOW, WS_EX_TOPMOST, WS_EX_TRANSPARENT, WS_POPUP,
     };
 
@@ -290,6 +291,15 @@ mod imp {
             let frame = picture.and_then(|(_, _, _, h)| leonida_menu::frame(h as u32));
             match (picture, frame) {
                 (Some((x, y, w, _)), Some(frame)) => {
+                    // The game can promote its borderless window above an already
+                    // topmost overlay. Reassert our Z order while visible, without
+                    // stealing focus (which would interfere with keyboard input).
+                    unsafe {
+                        SetWindowPos(
+                            hwnd, HWND_TOPMOST, 0, 0, 0, 0,
+                            SWP_NOACTIVATE | SWP_NOMOVE | SWP_NOSIZE,
+                        );
+                    }
                     let margin = (leonida_menu::theme::Theme::CURRENT.margin * frame.layers.scale)
                         .round() as i32;
                     let at = super::place(

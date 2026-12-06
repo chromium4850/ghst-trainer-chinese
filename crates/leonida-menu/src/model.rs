@@ -459,13 +459,22 @@ impl Menu {
 
     /// Whether `item`'s label or id contains `query` (any case, spaces as `_`).
     pub fn matches(item: &Item, query: &str) -> bool {
-        let q = query.trim().to_ascii_lowercase().replace(' ', "_");
-        if q.is_empty() {
-            return true;
-        }
-        let hay = |s: &str| s.to_ascii_lowercase().replace(' ', "_");
-        hay(item.label).contains(&q) || hay(item.id).contains(&q)
+        crate::search::matches(item.label, query)
+            || crate::search::matches(item.id, query)
+            || crate::search::matches(&crate::i18n::translate(item.label), query)
+            || crate::i18n::catalog_name(item.id).is_some_and(|name|
+                crate::search::matches(name.display, query)
+                    || crate::search::matches(name.english, query))
     }
+
+    pub fn set_search_text(&mut self, text: &str) {
+        if self.searching() {
+            self.filter = text.chars().filter(|c| !c.is_control()).take(64).collect();
+            self.reset_list_cursor();
+        }
+    }
+
+    pub fn search_text(&self) -> &str { &self.filter }
 
     fn listed(&self) -> Vec<&Item> {
         let items = &self.page().items;
@@ -711,8 +720,8 @@ impl Menu {
                 if !self.page().searchable {
                     return false;
                 }
-                if self.filter.len() >= 32
-                    || !(c.is_ascii_alphanumeric() || matches!(c, ' ' | '_' | '-'))
+                if self.filter.chars().count() >= 64
+                    || !(c.is_alphanumeric() || matches!(c, ' ' | '_' | '-'))
                 {
                     return false;
                 }
@@ -907,8 +916,10 @@ impl Menu {
             .map(|item| {
                 let enabled = item.header || backend.available(item.id).is_ok();
                 let chip = chip_for(item, backend);
+                let localized = crate::i18n::catalog_name(item.id);
+                let label = localized.map(|name| name.display).unwrap_or(item.label);
                 Row {
-                    label: item.label.to_owned(),
+                    label: label.to_owned(),
                     right: right(item, backend.value(item.id)),
                     enabled,
                     group_header: item.header,
@@ -916,7 +927,7 @@ impl Menu {
                     match_ranges: if query.is_empty() {
                         Vec::new()
                     } else {
-                        match_ranges(item.label, query)
+                        match_ranges(label, query)
                     },
                     badge: item.badge,
                 }
@@ -945,7 +956,8 @@ impl Menu {
             }
             (None, Some(item)) => match backend.available(item.id) {
                 Ok(()) => {
-                    footer = item.help.to_owned();
+                    footer = crate::i18n::catalog_help(item.id, item.help)
+                        .unwrap_or_else(|| item.help.to_owned());
                     footer_kind = FooterKind::Help;
                 }
                 Err(why) => {
@@ -1475,6 +1487,30 @@ mod tests {
         m.handle(Input::Left, &mut b);
         assert_eq!(m.cursor().selected, 0);
         assert!(b.done.is_empty());
+    }
+
+    #[test]
+    fn unicode_search_and_pinyin_filter_same_rows_and_backspace_one_character() {
+        let page = Page { title: "P", items: vec![
+            Item::new("test.police", "警车", "", Kind::Action),
+            Item::new("test.weapon", "突击步枪", "", Kind::Action),
+        ], searchable: true, tab: false };
+        let mut b = Fake::default();
+        let mut m = Menu::new(vec![page], 11);
+        m.handle(Input::Toggle, &mut b);
+        for q in ["警车", "jingche", "jc"] {
+            m.set_search_text(q);
+            assert_eq!(m.listed().len(), 1);
+            assert_eq!(m.listed()[0].id, "test.police");
+        }
+        m.set_search_text("警车");
+        m.handle(Input::Back, &mut b);
+        assert_eq!(m.search_text(), "警");
+        m.set_search_text("");
+        assert!(m.handle(Input::Type('枪'), &mut b));
+        assert_eq!(m.listed()[0].id, "test.weapon");
+        m.set_search_text(&"警".repeat(100));
+        assert_eq!(m.search_text().chars().count(), 64);
     }
 
     #[test]

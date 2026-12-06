@@ -396,6 +396,7 @@ impl Canvas {
         clip: Option<(i32, i32)>,
         tracking: i32,
     ) {
+        let text = crate::i18n::translate(text);
         let mut first = true;
         for c in text.chars() {
             let Some(g) = atlas.glyph(c) else { continue };
@@ -450,6 +451,22 @@ fn scale_alpha(c: Colour, factor: f32) -> Colour {
 
 /// `text` broken into lines no wider than `width`.
 fn wrap(atlas: &Atlas, text: &str, width: i32) -> Vec<String> {
+    let translated = crate::i18n::translate(text);
+    let text = translated.as_ref();
+    if text.chars().any(|c| !c.is_ascii()) {
+        let mut lines = Vec::new();
+        let mut line = String::new();
+        for ch in text.chars() {
+            let mut candidate = line.clone();
+            candidate.push(ch);
+            if !line.is_empty() && atlas.measure(&candidate) > width {
+                lines.push(std::mem::take(&mut line));
+            }
+            line.push(ch);
+        }
+        if !line.is_empty() { lines.push(line); }
+        return lines;
+    }
     let mut lines = Vec::new();
     let mut line = String::new();
     for word in text.split_whitespace() {
@@ -471,6 +488,8 @@ fn wrap(atlas: &Atlas, text: &str, width: i32) -> Vec<String> {
 }
 
 fn trunc(atlas: &Atlas, text: &str, maxw: i32) -> String {
+    let translated = crate::i18n::translate(text);
+    let text = translated.as_ref();
     if atlas.measure(text) <= maxw {
         return text.to_owned();
     }
@@ -1050,7 +1069,7 @@ fn draw_search(
     let tx = (fx + f(40.0)).round() as i32;
     let ty = (fy + f(23.0)).round() as i32;
     if sv.query.is_empty() {
-        let hint = format!("Type to search {} {}", sv.total, sv.noun);
+        let hint = format!("Ctrl+F 输入中文；可直接输入拼音（{} 项）", sv.total);
         c.text(
             &fonts.body,
             tx + f(4.0).round() as i32,

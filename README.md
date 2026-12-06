@@ -1,5 +1,10 @@
 # GHST Trainer
 
+> **GHST Trainer Chinese — unofficial derivative based on upstream v0.4.6.**
+> This repository preserves the original Git history, copyright notices and GPL-3.0-or-later license.
+> Local changes add Simplified Chinese localization, Chinese/pinyin search and Larp compatibility fixes.
+> See [简体中文说明](README.zh-CN.md) for the derivative's features, controls and build instructions.
+
 A trainer menu for GTA VI on [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA), as a drop-in mod
 DLL: [VIper](https://github.com/viper-community/viper)'s trainer menu (its pages, rows and hotkeys) on the F4 menu
 from [Mandy](https://github.com/ProjectLeonida/mandy), with Pixel's Afterimage look (an ink-glass panel, ecto and

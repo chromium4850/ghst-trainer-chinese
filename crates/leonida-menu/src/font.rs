@@ -32,6 +32,7 @@ pub struct Glyph {
 pub struct Atlas {
     /// Characters 32 to 126.
     pub glyphs: Vec<Glyph>,
+    pub unicode: std::collections::BTreeMap<char, Glyph>,
     /// Above and below the baseline, in pixels.
     pub ascent: i32,
     pub descent: i32,
@@ -40,6 +41,9 @@ pub struct Atlas {
 impl Atlas {
     /// The glyph of `c`; `?` for one it does not have.
     pub fn glyph(&self, c: char) -> Option<&Glyph> {
+        if let Some(glyph) = self.unicode.get(&c) {
+            return Some(glyph);
+        }
         let at = |c: u32| c.checked_sub(32).and_then(|i| self.glyphs.get(i as usize));
         at(c as u32).or_else(|| at(u32::from(b'?')))
     }
@@ -51,6 +55,7 @@ impl Atlas {
 
     /// How wide `text` is with `tracking` extra pixels between glyphs.
     pub fn measure_tracking(&self, text: &str, tracking: i32) -> i32 {
+        let text = crate::i18n::translate(text);
         let mut n = 0i32;
         let mut w = 0i32;
         for c in text.chars() {
@@ -120,6 +125,7 @@ impl FontSource for Dots {
             .collect();
         Atlas {
             glyphs,
+            unicode: Default::default(),
             ascent: 8 * dot as i32,
             descent: 2 * dot as i32,
         }

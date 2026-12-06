@@ -1,0 +1,382 @@
+model.buffalo	'07冒险家猛牛	'07冒险家猛牛	'07 Bravado Buffalo	PROG_VEHICLES_BUFFALO	af6bda09	2f2c010
+model.buffalo6	'19冒险家猛牛	'19冒险家猛牛	'19 Bravado Buffalo	PROG_VEHICLES_BUFFALO6	2332b10f	2f2c010
+model.meritlx	'20绝致刺刑官	'20绝致刺刑官	'20 Declasse Impaler	PROG_VEHICLES_MERITLX	36fbbd2b	2f2c010
+model.golfcarthotrod	'32威皮高小夫	'32威皮高小夫	'32 Vapid Golfer	PROG_VEHICLES_GOLFCARTHOTROD	00d6c248	2f2c010
+model.hustler	'32威皮赫斯勒	'32威皮赫斯勒	'32 Vapid Hustler	PROG_VEHICLES_HUSTLER	2e82f914	2f2c010
+model.hermes	'50亚班尼赫耳墨斯	'50亚班尼赫耳墨斯	'50 Albany Hermes	PROG_VEHICLES_HERMES	e2bab2e4	2f2c010
+model.declasse500	'55绝致山猫500	'55绝致山猫500	'55 Declasse Bobcat 500	PROG_VEHICLES_DECLASSE500	775b729a	2f2c010
+model.stanier55	'55威皮史塔尼亚	'55威皮史塔尼亚	'55 Vapid Stanier	PROG_VEHICLES_STANIER55	44196c58	2f2c010
+model.devanity	'59亚班尼虚华	'59亚班尼虚华	'59 Albany Devanity	PROG_VEHICLES_DEVANITY	b41a0090	2f2c010
+model.sungrazer	'61天狼星噬日	'61天狼星噬日	'61 Sirius Sungrazer	PROG_VEHICLES_SUNGRAZER	63b8805a	2f2c010
+model.mambagt	'64绝致曼巴GT	'64绝致曼巴GT	'64 Declasse Mamba GT	PROG_VEHICLES_MAMBAGT	82578848	2f2c010
+model.coquette2	'64非凡艳妇	'64非凡艳妇	'64 Invetero Coquette	PROG_VEHICLES_COQUETTE2	c66a58a5	2f2c010
+model.buccaneer	'65亚班尼风流海盗	'65亚班尼风流海盗	'65 Albany Buccaneer	PROG_VEHICLES_BUCCANEER	8b80361f	2f2c010
+model.chino	'65敦追里奇诺	'65敦追里奇诺	'65 Dundreary Chino	PROG_VEHICLES_CHINO	ae5589af	2f2c010
+model.dominatorclassic	'65威皮公路霸者	'65威皮公路霸者	'65 Vapid Dominator	PROG_VEHICLES_DOMINATORCLASSIC	232da19a	2f2c010
+model.yosemite	'67绝致约塞米蒂	'67绝致约塞米蒂	'67 Declasse Yosemite	PROG_VEHICLES_YOSEMITE	c35fe33b	2f2c010
+model.dominatorbuggy	'67公路霸者巴吉版	'67公路霸者巴吉版	'67 Dominator Buggy	VEHICLESPEC_DOMINATORBUGGY_BASE_SPEC_ITEM	8c1c772f	30ab010
+model.transgressor	'67不羁	'67不羁	'67 Transgressor	VEHICLESPEC_TRANSGRESSOR_BASE_SPEC_ITEM	b52a3f73	30ab010
+model.stallion	'68卡拉斯科种马	'68卡拉斯科种马	'68 Classique Stallion	PROG_VEHICLES_STALLION	fef27923	2f2c010
+model.gauntlet5	'69冒险家铁腕改装版	'69冒险家铁腕改装版	'69 Bravado Gauntlet Custom	PROG_VEHICLES_GAUNTLET5	efb7d88f	2f2c010
+model.ganado	'70威皮劲牛	'70威皮劲牛	'70 Vapid Ganado	PROG_VEHICLES_GANADO	4b0a8e93	2f2c010
+model.riataclassic	'70威皮利雅塔	'70威皮利雅塔	'70 Vapid Riata	PROG_VEHICLES_RIATACLASSIC	38b0fa0d	2f2c010
+model.parkland	'71绝致乐园	'71绝致乐园	'71 Declasse Parkland	PROG_VEHICLES_PARKLAND	93172c90	2f2c010
+model.tulip	'72绝致郁金	'72绝致郁金	'72 Declasse Tulip	PROG_VEHICLES_TULIP	f66762d6	2f2c010
+model.enduro	'72丁卡恩斗罗	'72丁卡恩斗罗	'72 Dinka Enduro	PROG_VEHICLES_ENDURO	43f1d7e8	2f2c010
+model.deviant	'72赛乐斯特异类	'72赛乐斯特异类	'72 Schyster Deviant	PROG_VEHICLES_DEVIANT	64b018b5	2f2c010
+model.cliffhanger	'72西部高潮	'72西部高潮	'72 Western Cliffhanger	PROG_VEHICLES_CLIFFHANGER	7e5a811a	2f2c010
+model.bfinjection4	'73沙丘征服者	'73沙丘征服者	'73 Injection	VEHICLESPEC_BFINJECTION4_BASE_SPEC_ITEM	5c6db91f	30ab010
+model.youga2	'74冒险家游侠	'74冒险家游侠	'74 Bravado Youga	PROG_VEHICLES_YOUGA2	a28f5649	2f2c010
+model.vamos	'74绝致瓦魔狮	'74绝致瓦魔狮	'74 Declasse Vamos	PROG_VEHICLES_VAMOS	8ce7c3a1	2f2c010
+model.manana	'77亚班尼明日之星	'77亚班尼明日之星	'77 Albany Manana	PROG_VEHICLES_MANANA	d858ab9a	2f2c010
+model.bandito	'77毕福匪徒	'77毕福匪徒	'77 BF Bandito	PROG_VEHICLES_BANDITO	1d9e53b2	2f2c010
+model.phoenix	'77英庞提不死鸟	'77英庞提不死鸟	'77 Imponte Phoenix	PROG_VEHICLES_PHOENIX	c1154de3	2f2c010
+model.tulip2	'78绝致郁金M-100	'78绝致郁金M-100	'78 Declasse Tulip M-100	PROG_VEHICLES_TULIP2	e69bac05	2f2c010
+model.journey	'78鱼鹰安旅者	'78鱼鹰安旅者	'78 Osprey Journey	PROG_VEHICLES_JOURNEY	05978582	2f2c010
+model.yougaxl	'79冒险家游侠XL	'79冒险家游侠XL	'79 Bravado Youga XL	PROG_VEHICLES_YOUGAXL	e23eaed5	2f2c010
+model.impaler6	'80绝致刺刑官	'80绝致刺刑官	'80 Declasse Impaler	PROG_VEHICLES_IMPALER6	13e8cb42	2f2c010
+model.towtruck	'80州际洋基	'80州际洋基	'80 Interstate Yankee	PROG_VEHICLES_TOWTRUCK	a54b29eb	2f2c010
+model.walton	'81绝致瓦尔顿	'81绝致瓦尔顿	'81 Declasse Walton	PROG_VEHICLES_WALTON	a5124652	2f2c010
+model.crawler	'82卡尼斯攀登者	'82卡尼斯攀登者	'82 Canis Crawler	PROG_VEHICLES_CRAWLER	bd3efa43	2f2c010
+model.ruiner	'82英庞提灭世暴徒	'82英庞提灭世暴徒	'82 Imponte Ruiner	PROG_VEHICLES_RUINER	55216069	2f2c010
+model.caddy2	'82麦霸子高尔夫球车	'82麦霸子高尔夫球车	'82 Maibatsu Caddy	PROG_VEHICLES_CADDY2	b4c96681	2f2c010
+model.moocher	'83威拉德慕彻	'83威拉德慕彻	'83 Willard Moocher	PROG_VEHICLES_MOOCHER	2487febf	2f2c010
+model.bobcatxl	'84绝致山猫XL	'84绝致山猫XL	'84 Declasse Bobcat XL	PROG_VEHICLES_BOBCATXL	58b6bbaa	2f2c010
+model.rebel	'84卡林叛逆男女	'84卡林叛逆男女	'84 Karin Rebel	PROG_VEHICLES_REBEL	543e4719	2f2c010
+model.emperor	'85亚班尼皇霸天	'85亚班尼皇霸天	'85 Albany Emperor	PROG_VEHICLES_EMPEROR	6e665ecf	2f2c010
+model.blista2	'85丁卡旅行家	'85丁卡旅行家	'85 Dinka Blista	PROG_VEHICLES_BLISTA2	2ef0b157	2f2c010
+model.futo	'85卡林福多	'85卡林福多	'85 Karin Futo	PROG_VEHICLES_FUTO	5fa57146	2f2c010
+model.woodland	'85赛乐斯特林地	'85赛乐斯特林地	'85 Schyster Woodland	PROG_VEHICLES_WOODLAND	00efb3ce	2f2c010
+model.sentinelclassic2	'85绝品卫士	'85绝品卫士	'85 Übermacht Sentinel	PROG_VEHICLES_SENTINELCLASSIC2	ca01c28c	2f2c010
+model.rancher	'86绝致蓝彻	'86绝致蓝彻	'86 Declasse Rancher	PROG_VEHICLES_RANCHER	382d92b7	2f2c010
+model.cometretro	'88菲斯特陆上彗星	'88菲斯特陆上彗星	'88 Pfister Comet	PROG_VEHICLES_COMETRETRO	d8b94e26	2f2c010
+model.elegy	'90爱尼仕挽歌	'90爱尼仕挽歌	'90 Annis Elegy	PROG_VEHICLES_ELEGY	6c96b42c	2f2c010
+model.lasso	'90威拉德套索	'90威拉德套索	'90 Willard Lasso	PROG_VEHICLES_LASSO	04f3bbf0	2f2c010
+model.patriot3	'92巨象爱国者	'92巨象爱国者	'92 Mammoth Patriot	PROG_VEHICLES_PATRIOT3	62a81b50	2f2c010
+model.grouse	'92威拉德松鸡	'92威拉德松鸡	'92 Willard Grouse	PROG_VEHICLES_GROUSE	ccb8d69c	2f2c010
+model.arcturus	'93敦追里大角星	'93敦追里大角星	'93 Dundreary Arcturus	PROG_VEHICLES_ARCTURUS	61c839a8	2f2c010
+model.hellion	'95爱尼仕恶人	'95爱尼仕恶人	'95 Annis Hellion	PROG_VEHICLES_HELLION	924b93e4	2f2c010
+model.bison900	'95冒险家野牛900	'95冒险家野牛900	'95 Bravado Bison 900	PROG_VEHICLES_BISON900	3af51647	2f2c010
+model.impaler5	'95绝致刺刑官SZ	'95绝致刺刑官SZ	'95 Declasse Impaler SZ	PROG_VEHICLES_IMPALER5	24ce6d0d	2f2c010
+model.cheetah2	'95古罗帝猎豹	'95古罗帝猎豹	'95 Grotti Cheetah	PROG_VEHICLES_CHEETAH2	125d62d4	2f2c010
+model.trotter	'95威拉德迅走	'95威拉德迅走	'95 Willard Trotter	PROG_VEHICLES_TROTTER	93964eeb	2f2c010
+model.infernus2	'96佩嘉西炼狱魔	'96佩嘉西炼狱魔	'96 Pegassi Infernus	PROG_VEHICLES_INFERNUS2	7d34f7fd	2f2c010
+model.penumbraff	'97麦霸子半影使者FF	'97麦霸子半影使者FF	'97 Maibatsu Penumbra FF	PROG_VEHICLES_PENUMBRAFF	1a3d59dd	2f2c010
+model.feroci	'98卡林超速	'98卡林超速	'98 Karin Feroci	PROG_VEHICLES_FEROCI	e8cb8702	2f2c010
+model.stanier	'98威皮史塔尼亚	'98威皮史塔尼亚	'98 Vapid Stanier	PROG_VEHICLES_STANIER	26a8dd4e	2f2c010
+model.stockade	'99州际拦截者	'99州际拦截者	'99 Interstate Stockade	PROG_VEHICLES_STOCKADE	5a2081a4	2f2c010
+model.tractor2	'99杰克西皮农耕机	'99杰克西皮农耕机	'99 Jack Sheepe Fieldmaster	PROG_VEHICLES_TRACTOR2	8bca5c23	2f2c010
+model.train	AML205	AML205	AML 205	VEHICLESPEC_TRAIN_BASE_SPEC_ITEM	7e6c995f	30ab010
+model.traincar2	AML C2	AML C2	AML C2	VEHICLESPEC_TRAINCAR2_BASE_SPEC_ITEM	7fedbfcf	30ab010
+model.traileradvert	广告拖车	广告拖车	Advert Trailer	VEHICLESPEC_TRAILERADVERT_BASE_SPEC_ITEM	43502b13	30ab010
+model.airgator	风鳄风扇艇09	风鳄风扇艇09	Airgator Airboat 09	PROG_VEHICLES_AIRGATOR	3dd24c11	2f2c010
+model.airmule	飞骡	飞骡	Airmule	VEHICLESPEC_AIRMULE_BASE_SPEC_ITEM	af5a0b0b	30ab010
+model.cavalcade3	亚班尼骑兵XL	亚班尼骑兵XL	Albany Cavalcade XL	PROG_VEHICLES_CAVALCADE3	fa954786	2f2c010
+model.primo	亚班尼初代	亚班尼初代	Albany Primo	PROG_VEHICLES_PRIMO	8006f112	2f2c010
+model.vstr	亚班尼V-STR	亚班尼V-STR	Albany V-STR	PROG_VEHICLES_VSTR	f3575ff2	2f2c010
+model.dubsta	贝飞特迪布达	贝飞特迪布达	Ambergris Torlan	PROG_VEHICLES_DUBSTA	f8fc087d	2f2c010
+model.guardiantx2	威皮守护者TX2	威皮守护者TX2	Ambrosia	PROG_VEHICLES_GUARDIANTX2	68141703	2f2c010
+model.ambulance2	州际救护车	州际救护车	Ambulance 2	PROG_VEHICLES_AMBULANCE2	4b6cccca	2f2c010
+model.animus	奥北安尼姆斯	奥北安尼姆斯	Animus	PROG_VEHICLES_ANIMUS	05a4a086	2f2c010
+model.paragon	阿斯科帕拉贡	阿斯科帕拉贡	Ascot Paragon	PROG_VEHICLES_PARAGON	f9529437	2f2c010
+model.digger	B3000挖掘机	B3000挖掘机	B3000 Excavator	VEHICLESPEC_DIGGER_BASE_SPEC_ITEM	2427d956	30ab010
+model.greta	毕福格蕾塔	毕福格蕾塔	BF Greta	PROG_VEHICLES_GRETA	2d7aa234	2f2c010
+model.intruder	卡林入侵者	卡林入侵者	BF Intruder	PROG_VEHICLES_INTRUDER	b71cbc3b	2f2c010
+model.trailerbaggage1	行李拖车 (trailerbaggage1)	行李拖车	Baggage Trailer (trailerbaggage1)	VEHICLESPEC_TRAILERBAGGAGE1_BASE_SPEC_ITEM	f0ee7d0f	30ab010
+model.trailerbaggage2	行李拖车 (trailerbaggage2)	行李拖车	Baggage Trailer (trailerbaggage2)	VEHICLESPEC_TRAILERBAGGAGE2_BASE_SPEC_ITEM	c3a950ad	30ab010
+model.baletrailer	草捆拖车	草捆拖车	Bale Trailer	VEHICLESPEC_BALETRAILER_BASE_SPEC_ITEM	aec8c7f0	30ab010
+model.schafters	贝飞特莎夫特S	贝飞特莎夫特S	Benefactor Schafter S	PROG_VEHICLES_SCHAFTERS	182983ea	2f2c010
+model.schafter3	贝飞特莎夫特V12	贝飞特莎夫特V12	Benefactor Schafter V12	PROG_VEHICLES_SCHAFTER3	bba84b85	2f2c010
+model.schutzen	贝飞特速神	贝飞特速神	Benefactor Schutzen	PROG_VEHICLES_SCHUTZEN	fc3e5f4d	2f2c010
+model.spritz	贝飞特史普兹	贝飞特史普兹	Benefactor Spritz	PROG_VEHICLES_SPRITZ	8e1e525f	2f2c010
+model.xls	贝飞特XLS	贝飞特XLS	Benefactor XLS	PROG_VEHICLES_XLS	03d78e1a	2f2c010
+model.benson	'97州际班森	'97州际班森	Benson	PROG_VEHICLES_BENSON	eea408f6	2f2c010
+model.biff	卡莱特倾卸车	卡莱特倾卸车	Biff	PROG_VEHICLES_BIFF	df2c3ed4	2f2c010
+model.blade500	刀锋500	刀锋500	Blade 500	PROG_VEHICLES_BLADE500	213704ad	2f2c010
+model.trailerboats1	船艇拖车 (trailerboats1)	船艇拖车	Boat Trailer (trailerboats1)	VEHICLESPEC_TRAILERBOATS1_BASE_SPEC_ITEM	3546af9f	30ab010
+model.trailerboats2	船艇拖车 (trailerboats2)	船艇拖车	Boat Trailer (trailerboats2)	VEHICLESPEC_TRAILERBOATS2_BASE_SPEC_ITEM	e9b7a78a	30ab010
+model.trailerboats3	船艇拖车 (trailerboats3)	船艇拖车	Boat Trailer (trailerboats3)	VEHICLESPEC_TRAILERBOATS3_BASE_SPEC_ITEM	385556e0	30ab010
+model.trailerboats4	船艇拖车 (trailerboats4)	船艇拖车	Boat Trailer (trailerboats4)	VEHICLESPEC_TRAILERBOATS4_BASE_SPEC_ITEM	efe1db01	30ab010
+model.trailerboats5	船艇拖车 (trailerboats5)	船艇拖车	Boat Trailer (trailerboats5)	VEHICLESPEC_TRAILERBOATS5_BASE_SPEC_ITEM	593936c7	30ab010
+model.bombora	潜浪S23 CCS	潜浪S23 CCS	Bombora S23 CCS	PROG_VEHICLES_BOMBORA	e1312110	2f2c010
+model.mobilityscooter	宝玛速	宝玛速	Boomazoom	VEHICLESPEC_MOBILITYSCOOTER_BASE_SPEC_ITEM	be2bcf33	30ab010
+model.jet2	博彻015A	博彻015A	Bottcher 015A	PROG_VEHICLES_JET2	6bf698b8	2f2c010
+model.jet	博彻020	博彻020	Bottcher 020	PROG_VEHICLES_JET	f370254b	2f2c010
+model.buzzard	博彻秃鹰直升机	博彻秃鹰直升机	Bottcher Buzzard	PROG_VEHICLES_BUZZARD	27a92cdd	2f2c010
+model.duster	博彻洒药机	博彻洒药机	Bottcher Duster	PROG_VEHICLES_DUSTER	781fb053	2f2c010
+model.aphid	冒险家蚜虫	冒险家蚜虫	Bravado Aphid	PROG_VEHICLES_APHID	a52768d7	2f2c010
+model.banshee	冒险家女妖	冒险家女妖	Bravado Banshee	PROG_VEHICLES_BANSHEE	91b675b1	2f2c010
+model.bison	冒险家野牛	冒险家野牛	Bravado Bison	PROG_VEHICLES_BISON	dafd6e67	2f2c010
+model.bison4	'95冒险家野牛	'95冒险家野牛	Bravado Bison (bison4)	PROG_VEHICLES_BISON4	5263febc	2f2c010
+model.bison1800	冒险家野牛1800	冒险家野牛1800	Bravado Bison 1800	PROG_VEHICLES_BISON1800	5bd64063	2f2c010
+model.bison3800	冒险家野牛3800	冒险家野牛3800	Bravado Bison 3800	PROG_VEHICLES_BISON3800	002babd1	2f2c010
+model.bogan	冒险家莽汉	冒险家莽汉	Bravado Bogan	PROG_VEHICLES_BOGAN	6d9e413b	2f2c010
+model.gresleyxt	冒险家情欲猎手XT	冒险家情欲猎手XT	Bravado Gresley XT	PROG_VEHICLES_GRESLEYXT	6c72bfb8	2f2c010
+model.minivan	冒险家旅居	冒险家旅居	Bravado Sojourn	PROG_VEHICLES_MINIVAN	aa9d4987	2f2c010
+model.boxville	威霸厢村	威霸厢村	Brute Boxville	PROG_VEHICLES_BOXVILLE	76d3385a	2f2c010
+model.riot	威霸警用防暴车	威霸警用防暴车	Brute Police Riot	PROG_VEHICLES_RIOT	de93cff6	2f2c010
+model.rentalbus	威霸租赁巴士	威霸租赁巴士	Brute Rental Bus	PROG_VEHICLES_RENTALBUS	5201468f	2f2c010
+model.ripley	威霸机场牵引车	威霸机场牵引车	Brute Ripley	PROG_VEHICLES_RIPLEY	08764bb7	2f2c010
+model.taco	威霸玉米饼餐车	威霸玉米饼餐车	Brute Taco Van	PROG_VEHICLES_TACO	05082589	2f2c010
+model.maverick	白金汉小蛮牛	白金汉小蛮牛	Buckingham Maverick	PROG_VEHICLES_MAVERICK	e8c0e668	2f2c010
+model.shamal	白金汉夏玛尔	白金汉夏玛尔	Buckingham Shamal	PROG_VEHICLES_SHAMAL	0a152447	2f2c010
+model.swift	白金汉斯威夫特	白金汉斯威夫特	Buckingham Swift	PROG_VEHICLES_SWIFT	c2624b30	2f2c010
+model.valkyrie	白金汉女武神	白金汉女武神	Buckingham Valkyrie	PROG_VEHICLES_VALKYRIE	1f5a1e5d	2f2c010
+model.volatus	白金汉弗拉图斯	白金汉弗拉图斯	Buckingham Volatus	PROG_VEHICLES_VOLATUS	5c70521d	2f2c010
+model.phantom3	'81乔氏魅影改装版	'81乔氏魅影改装版	Burnished Alvino	PROG_VEHICLES_PHANTOM3	77cc38c9	2f2c010
+model.burrito	'98绝致小驴	'98绝致小驴	Burrito	PROG_VEHICLES_BURRITO	aa84c049	2f2c010
+model.bus2	威夫勒巴士	威夫勒巴士	Bus	PROG_VEHICLES_BUS2	caf4eb67	2f2c010
+model.calder	惊涛CB69	惊涛CB69	Calder	PROG_VEHICLES_CALDER	25f4d7ab	2f2c010
+model.dibnah	惊涛狄普娜	惊涛狄普娜	Calder Dibnah	PROG_VEHICLES_DIBNAH	9bf2a898	2f2c010
+model.marquis	惊涛水上侯爵	惊涛水上侯爵	Calder Marquis	PROG_VEHICLES_MARQUIS	86390cdb	2f2c010
+model.shasa	惊涛珍水	惊涛珍水	Calder Shasa	PROG_VEHICLES_SHASA	00411d76	2f2c010
+model.yakuruna	惊涛水中灵	惊涛水中灵	Calder Yakuruna	PROG_VEHICLES_YAKURUNA	ae235ea5	2f2c010
+model.kamacho	卡尼斯卡马乔	卡尼斯卡马乔	Canis Kamacho	PROG_VEHICLES_KAMACHO	c5b0f5b4	2f2c010
+model.mesa	卡尼斯炎魔	卡尼斯炎魔	Canis Mesa	PROG_VEHICLES_MESA	176b6781	2f2c010
+model.carbonrs	长崎碳纤RS	长崎碳纤RS	Carbon RS	PROG_VEHICLES_CARBONRS	e45cdd23	2f2c010
+model.hauler	卡莱特搬运者	卡莱特搬运者	Cartright Hauler	PROG_VEHICLES_HAULER	a0df1d71	2f2c010
+model.clarion	号角	号角	Clarion	PROG_VEHICLES_CLARION	7146f599	2f2c010
+model.coach	威夫勒白狗巴士	威夫勒白狗巴士	Coach	PROG_VEHICLES_COACH	98a4660c	2f2c010
+model.raiden	旋风雷电	旋风雷电	Coil Raiden	PROG_VEHICLES_RAIDEN	b5284392	2f2c010
+model.contender	卡林争夺者	卡林争夺者	Contender	PROG_VEHICLES_CONTENDER	196c2053	2f2c010
+model.kayak	浪尖皮划艇	浪尖皮划艇	Crest Kayak	PROG_VEHICLES_KAYAK	91e35586	2f2c010
+model.cypher	绝品塞弗	绝品塞弗	Cypher (custom Pegassi Vitello)	PROG_VEHICLES_CYPHER	79e49649	2f2c010
+model.dzy200	DZY 200	DZY 200	DZY 200	DZY200	c9c60901	2f2c010
+model.dzy80	DZY 80	DZY 80	DZY 80	DZY80	635d0e90	2f2c010
+model.crake	戴克苦恶鸟	戴克苦恶鸟	Decker Crake	PROG_VEHICLES_CRAKE	ef4f7189	2f2c010
+model.akane	绝致阿卡尼	绝致阿卡尼	Declasse Akane	PROG_VEHICLES_AKANE	e887c3b6	2f2c010
+model.ambulance	绝致救护车	绝致救护车	Declasse Ambulance	PROG_VEHICLES_AMBULANCE	a16b8dad	2f2c010
+model.granger	绝致农夫	绝致农夫	Declasse Granger	PROG_VEHICLES_GRANGER	afdbaf06	2f2c010
+model.granger3600lx	绝致农夫3600LX	绝致农夫3600LX	Declasse Granger 3600LX	PROG_VEHICLES_GRANGER3600LX	da589323	2f2c010
+model.vigero3	绝致活力够ZX敞篷版	绝致活力够ZX敞篷版	Declasse Vigero ZX Convertible	PROG_VEHICLES_VIGERO3	24b34d8d	2f2c010
+model.erode	佩罗易骑得	佩罗易骑得	Del Perro Erode	PROG_VEHICLES_ERODE	5ce6a972	2f2c010
+model.scorcher	佩罗先驱者	佩罗先驱者	Del Perro Scorcher	PROG_VEHICLES_SCORCHER	751106ab	2f2c010
+model.dinghy	丁格思柯摩	丁格思柯摩	Dingus Como	PROG_VEHICLES_DINGHY	e1fb33b6	2f2c010
+model.coastguard	丁格思海卫	丁格思海卫	Dingus Garda	PROG_VEHICLES_COASTGUARD	ec4791d7	2f2c010
+model.chavosxs	丁卡查沃斯XS	丁卡查沃斯XS	Dinka Chavos XS	PROG_VEHICLES_CHAVOSXS	c089ce72	2f2c010
+model.double	丁卡双T	丁卡双T	Dinka Double-T	PROG_VEHICLES_DOUBLE	476ddb38	2f2c010
+model.sugoi	丁卡斯国一	丁卡斯国一	Dinka Sugoi	PROG_VEHICLES_SUGOI	0f6b1440	2f2c010
+model.verus	丁卡维鲁斯	丁卡维鲁斯	Dinka Verus	PROG_VEHICLES_VERUS	b4ae0285	2f2c010
+model.dump	矿石搬运车	矿石搬运车	Dump	PROG_VEHICLES_DUMP	30d37f44	2f2c010
+model.landstalker2	敦追里追捕者XL	敦追里追捕者XL	Dundreary Landstalker XL	PROG_VEHICLES_LANDSTALKER2	01519f03	2f2c010
+model.sultan	皇霸天王者	皇霸天王者	Emperor Sultan	PROG_VEHICLES_SULTAN	c49ddacd	2f2c010
+model.vectre	皇霸天韦柯特	皇霸天韦柯特	Emperor Vectre	PROG_VEHICLES_VECTRE	ce9276a1	2f2c010
+model.tribike	极限耐力气动自行车	极限耐力气动自行车	Endurex Aerobike	PROG_VEHICLES_TRIBIKE	1b2287a1	2f2c010
+model.fr36	深水FR36	深水FR36	Fathom FR36	PROG_VEHICLES_FR36	b06635e3	2f2c010
+model.flatdeck	航尔平板船	航尔平板船	Flatdeck	PROG_VEHICLES_FLATDECK	9abc3282	2f2c010
+model.freight	运王'86	运王'86	Freight '86	VEHICLESPEC_FREIGHT_BASE_SPEC_ITEM	458fa98c	30ab010
+model.freightcar	货运车	货运车	Freight Car	VEHICLESPEC_FREIGHTCAR_BASE_SPEC_ITEM	c9a7b5f8	30ab010
+model.freightgrain	货运粮食车	货运粮食车	Freight Grain	VEHICLESPEC_FREIGHTGRAIN_BASE_SPEC_ITEM	06d9f280	30ab010
+model.freighttrailer	货运拖车	货运拖车	Freight Trailer	VEHICLESPEC_FREIGHTTRAILER_BASE_SPEC_ITEM	22b1035d	30ab010
+model.furrowtc2350	犁沟TC 2350	犁沟TC 2350	Furrow TC 2350	VEHICLESPEC_FURROWTC2350_BASE_SPEC_ITEM	d4bede66	30ab010
+model.baller2	悠游行者	悠游行者	Gallivanter Baller	PROG_VEHICLES_BALLER2	ceb2100d	2f2c010
+model.baller8	悠游行者ST-D	悠游行者ST-D	Gallivanter Baller ST-D	PROG_VEHICLES_BALLER8	d4569b5a	2f2c010
+model.gauntlet4	冒险家铁腕地狱火	冒险家铁腕地狱火	Gauntlet (gauntlet4)	PROG_VEHICLES_GAUNTLET4	df04b729	2f2c010
+model.slamvan	'56威皮大满贯皮卡	'56威皮大满贯皮卡	Glitterbomb APOC	PROG_VEHICLES_SLAMVAN	fde424e7	2f2c010
+model.trailergooseneck	鹅颈拖车	鹅颈拖车	Gooseneck Trailer	VEHICLESPEC_TRAILERGOOSENECK_BASE_SPEC_ITEM	349dd2da	30ab010
+model.graintrailer	谷物拖车	谷物拖车	Grain Trailer	VEHICLESPEC_GRAINTRAILER_BASE_SPEC_ITEM	247e12a8	30ab010
+model.zorrusso	格兰馥玛佐路索	格兰馥玛佐路索	Granforma Zorrusso	PROG_VEHICLES_ZORRUSSO	4f90b50d	2f2c010
+model.carbonizzare	古罗帝汗血宝马	古罗帝汗血宝马	Grotti Carbonizzare	PROG_VEHICLES_CARBONIZZARE	bf18f3f3	2f2c010
+model.italirsx	古罗帝义塔力RSX	古罗帝义塔力RSX	Grotti Itali RSX	PROG_VEHICLES_ITALIRSX	c3af42e9	2f2c010
+model.airtug	HVY行李拖车	HVY行李拖车	HVY Airtug	PROG_VEHICLES_AIRTUG	9246a6ad	2f2c010
+model.bulldozer	HVY推土车	HVY推土车	HVY Bulldozer	PROG_VEHICLES_BULLDOZER	13ef8a6d	2f2c010
+model.dorado	冒险家剑鱼	冒险家剑鱼	HVY Dorado	PROG_VEHICLES_DORADO	8b6ccf05	2f2c010
+model.wastelander	HVY拓荒者	HVY拓荒者	HVY Wastelander	PROG_VEHICLES_WASTELANDER	809595f5	2f2c010
+model.apc	豪纳斯装甲运兵车	豪纳斯装甲运兵车	Hauners APC	PROG_VEHICLES_APC	3dbdc599	2f2c010
+model.brigade	豪纳斯劲旅	豪纳斯劲旅	Hauners Brigade	PROG_VEHICLES_BRIGADE	591763c2	2f2c010
+model.cargobob	豪纳斯运兵直升机	豪纳斯运兵直升机	Hauners Cargobob	PROG_VEHICLES_CARGOBOB	f1030f87	2f2c010
+model.lazer	豪纳斯P-996天煞	豪纳斯P-996天煞	Hauners P-996 LAZER	PROG_VEHICLES_LAZER	74df3ac4	2f2c010
+model.rhino	豪纳斯犀牛坦克	豪纳斯犀牛坦克	Hauners Rhino Tank	PROG_VEHICLES_RHINO	32174979	2f2c010
+model.ridgway	豪纳斯里奇威	豪纳斯里奇威	Hauners Ridgway	PROG_VEHICLES_RIDGWAY	eefb5185	2f2c010
+model.pontoon	航尔浮桥船	航尔浮桥船	Hulls Pontoon	PROG_VEHICLES_PONTOON	6f9d61cc	2f2c010
+model.seacab	航尔水上出租	航尔水上出租	Hulls Seacab	PROG_VEHICLES_SEACAB	26db19ef	2f2c010
+model.seashark	疾浪	疾浪	Hydroblast	VEHICLESPEC_SEASHARK_BASE_SPEC_ITEM	1499747f	30ab010
+model.inflatableflamingo	充气火烈鸟	充气火烈鸟	Inflatable Flamingo	VEHICLESPEC_INFLATABLEFLAMINGO_BASE_SPEC_ITEM	70695c3f	30ab010
+model.inflatabletowring	充气坐圈	充气坐圈	Inflatable Towring	VEHICLESPEC_INFLATABLETOWRING_BASE_SPEC_ITEM	2aa39613	30ab010
+model.yosemite1500	绝致约塞米蒂1500	绝致约塞米蒂1500	Interstate Ambulance	PROG_VEHICLES_YOSEMITE1500	b304cc86	2f2c010
+model.coquette	非凡艳妇	非凡艳妇	Invetero Coquette	PROG_VEHICLES_COQUETTE	0ad3de5f	2f2c010
+model.coquette4	非凡艳妇D10	非凡艳妇D10	Invetero Coquette D10	PROG_VEHICLES_COQUETTE4	ac03a3d8	2f2c010
+model.mb210	乔氏MB2-10	乔氏MB2-10	JoBuilt MB2-10	PROG_VEHICLES_MB210	f45f3f3c	2f2c010
+model.rubble	乔氏砂通天	乔氏砂通天	JoBuilt Rubble	PROG_VEHICLES_RUBBLE	9999ee9a	2f2c010
+model.jubilee	白金汉吉伯力	白金汉吉伯力	Jubilee	PROG_VEHICLES_JUBILEE	c3644cbe	2f2c010
+model.allander	卡林致远	卡林致远	Karin Allander	PROG_VEHICLES_ALLANDER	729a76fe	2f2c010
+model.asterope2	卡林爱硕普GZ	卡林爱硕普GZ	Karin Asterope GZ	PROG_VEHICLES_ASTEROPE2	b7e993a4	2f2c010
+model.vivanite	卡林维瓦尼特	卡林维瓦尼特	Karin Vivanite	PROG_VEHICLES_VIVANITE	75254f68	2f2c010
+model.lurepredator	L35P	L35P	L35P	VEHICLESPEC_LUREPREDATOR_BASE_SPEC_ITEM	e4cbf4de	30ab010
+model.avarus	LCC阿瓦鲁斯	LCC阿瓦鲁斯	LCC Avarus	PROG_VEHICLES_AVARUS	06d1f206	2f2c010
+model.duster2	麦鸡300-H	麦鸡300-H	Lapwing 300-H	PROG_VEHICLES_DUSTER2	3a3047f9	2f2c010
+model.mallard	麦鸡野鸭	麦鸡野鸭	Lapwing Mallard	PROG_VEHICLES_MALLARD	f6e39b35	2f2c010
+model.mammatus	麦鸡天行巨兽	麦鸡天行巨兽	Lapwing Mammatus	PROG_VEHICLES_MAMMATUS	5f864125	2f2c010
+model.forklift	叉它	叉它	Lifta	PROG_VEHICLES_FORKLIFT	62f9b9f8	2f2c010
+model.skivvy	猎饵追猎者L20S	猎饵追猎者L20S	Lure Predator L20S	PROG_VEHICLES_SKIVVY	ba4264cf	2f2c010
+model.crane	MTL CR5013	MTL CR5013	MTL CR5013	PROG_VEHICLES_CRANE	b7d9868e	2f2c010
+model.packer	MTL车辆运送车	MTL车辆运送车	MTL Packer	PROG_VEHICLES_PACKER	9b3ef070	2f2c010
+model.firetruk2	MTL泵浦消防车	MTL泵浦消防车	MTL Pumper	PROG_VEHICLES_FIRETRUK2	a25332dd	2f2c010
+model.caddy	麦霸子高尔夫球车	麦霸子高尔夫球车	Maibatsu Caddy	PROG_VEHICLES_CADDY	4c16b9c7	2f2c010
+model.iota	麦霸子约塔	麦霸子约塔	Maibatsu Iota	PROG_VEHICLES_IOTA	bfcabd6c	2f2c010
+model.manchez	麦霸子曼切兹	麦霸子曼切兹	Maibatsu Manchez	PROG_VEHICLES_MANCHEZ	13e7f8da	2f2c010
+model.mule	麦霸子猛骡	麦霸子猛骡	Maibatsu Mule	PROG_VEHICLES_MULE	f5e9b960	2f2c010
+model.penumbra	麦霸子半影使者	麦霸子半影使者	Maibatsu Penumbra	PROG_VEHICLES_PENUMBRA	c48e95be	2f2c010
+model.sanchez	麦霸子桑切斯	麦霸子桑切斯	Maibatsu Sanchez	PROG_VEHICLES_SANCHEZ	78e22bb0	2f2c010
+model.dodo	巨象嘟嘟鸟	巨象嘟嘟鸟	Mammoth Dodo	PROG_VEHICLES_DODO	5b4ecfed	2f2c010
+model.marshall	威皮马绍尔	威皮马绍尔	Marshall	PROG_VEHICLES_MARSHALL	ea84c752	2f2c010
+model.blast	莫坎爆轰	莫坎爆轰	Mer-Can Blast	PROG_VEHICLES_BLAST	a815aead	2f2c010
+model.outlaw	莫坎不法之徒	莫坎不法之徒	Mer-Can Outlaw	PROG_VEHICLES_OUTLAW	04bab540	2f2c010
+model.metromule	轻轨运骡	轻轨运骡	Metromule	VEHICLESPEC_METROMULE_BASE_SPEC_ITEM	62c96b13	30ab010
+model.metrotrain2	轻轨列车	轻轨列车	Metrotrain	VEHICLESPEC_METROTRAIN2_BASE_SPEC_ITEM	14d1eee4	30ab010
+model.muckspreader	施肥人	施肥人	Mucker	VEHICLESPEC_MUCKSPREADER_BASE_SPEC_ITEM	3708e892	30ab010
+model.nimbe	长崎光耀	长崎光耀	Nagasaki Nimbe	PROG_VEHICLES_NIMBE	f05cf882	2f2c010
+model.sfb1000	长崎SFB 1000	长崎SFB 1000	Nagasaki SFB 1000	PROG_VEHICLES_SFB1000	db32e778	2f2c010
+model.seasparrow	长崎海雀	长崎海雀	Nagasaki Sea Sparrow	PROG_VEHICLES_SEASPARROW	f69228f2	2f2c010
+model.blazer4	长崎街头烈焰	长崎街头烈焰	Nagasaki Street Blazer	PROG_VEHICLES_BLAZER4	e417604b	2f2c010
+model.tao	长崎小淘	长崎小淘	Nagasaki Tao	PROG_VEHICLES_TAO	4128f758	2f2c010
+model.nepa	丁格思内帕	丁格思内帕	Nepa (custom '85 Dinka Blista)	PROG_VEHICLES_NEPA	5a6c8ee5	2f2c010
+model.nimbus	麦鸡灵气	麦鸡灵气	Nimbus	PROG_VEHICLES_NIMBUS	9a3c2f59	2f2c010
+model.drafter	奥北8F尾随者	奥北8F尾随者	Obey 8F Drafter	PROG_VEHICLES_DRAFTER	ae9b5d13	2f2c010
+model.tailgater2	奥北密探S	奥北密探S	Obey Tailgater S	PROG_VEHICLES_TAILGATER2	6ab23e6c	2f2c010
+model.jugular	欧斯洛扼喉	欧斯洛扼喉	Ocelot Jugular	PROG_VEHICLES_JUGULAR	87881428	2f2c010
+model.tempesta	佩嘉西风暴	佩嘉西风暴	Pegassi Tempesta	PROG_VEHICLES_TEMPESTA	360a3663	2f2c010
+model.toros	佩嘉西奔牛	佩嘉西奔牛	Pegassi Toros	PROG_VEHICLES_TOROS	c1d11afe	2f2c010
+model.vitello	佩嘉西小牛	佩嘉西小牛	Pegassi Vitello	PROG_VEHICLES_VITELLO	1f12c572	2f2c010
+model.astron	菲斯特宇航	菲斯特宇航	Pfister Astron	PROG_VEHICLES_ASTRON	9b2a43f1	2f2c010
+model.comet7	菲斯特陆上彗星S2	菲斯特陆上彗星S2	Pfister Comet S2	PROG_VEHICLES_COMET7	832d816c	2f2c010
+model.growler	菲斯特嚎叫者	菲斯特嚎叫者	Pfister Growler	PROG_VEHICLES_GROWLER	7ae06d5e	2f2c010
+model.neon	菲斯特霓虹	菲斯特霓虹	Pfister Neon	PROG_VEHICLES_NEON	1009f931	2f2c010
+model.picador	'72绝致斗牛士	'72绝致斗牛士	Picador	PROG_VEHICLES_PICADOR	44fc364e	2f2c010
+model.furia	匹西亚狂热	匹西亚狂热	Piccia Furia	PROG_VEHICLES_FURIA	6f77d629	2f2c010
+model.polmav	白金汉警用小蛮牛	白金汉警用小蛮牛	Police Maverick	PROG_VEHICLES_POLMAV	c204ade0	2f2c010
+model.esskey	普林西比爱时吉	普林西比爱时吉	Principe Esskey	PROG_VEHICLES_ESSKEY	7b29426e	2f2c010
+model.lectro	普林西比雷克卓	普林西比雷克卓	Principe Lectro	PROG_VEHICLES_LECTRO	0c6d2ed0	2f2c010
+model.emerus	培罗艾梅鲁斯	培罗艾梅鲁斯	Progen Emerus	PROG_VEHICLES_EMERUS	95232555	2f2c010
+model.pulsebike	脉动摩托	脉动摩托	Pulsebike	VEHICLESPEC_PULSEBIKE_BASE_SPEC_ITEM	2f6febe0	30ab010
+model.quadtrailer	小型拖车	小型拖车	Quad Trailer	VEHICLESPEC_QUADTRAILER_BASE_SPEC_ITEM	5de81160	30ab010
+model.reclaimerclassic	'70威皮追索者	'70威皮追索者	Reclaimer Classic	PROG_VEHICLES_RECLAIMERCLASSIC	4894d561	2f2c010
+model.wymankitcar	雷诺兹组装车	雷诺兹组装车	Reynolds Kit Car	PROG_VEHICLES_WYMANKITCAR	581bc633	2f2c010
+model.cretacean	拉格尔白垩	拉格尔白垩	Rugger Cretacean	PROG_VEHICLES_CRETACEAN	1193df3d	2f2c010
+model.fortune	拉格尔好运	拉格尔好运	Rugger Fortune	PROG_VEHICLES_FORTUNE	b8fec051	2f2c010
+model.hemming	拉格尔赫名	拉格尔赫名	Rugger Hemming	PROG_VEHICLES_HEMMING	9f3332a3	2f2c010
+model.rhode	拉格尔罗德	拉格尔罗德	Rugger Rhode	PROG_VEHICLES_RHODE	36fa00df	2f2c010
+model.pmp700	赛乐斯特PMP 700	赛乐斯特PMP 700	Schyster PMP 700	PROG_VEHICLES_PMP700	0a79f3cc	2f2c010
+model.seaenchantress	海上魔女	海上魔女	Sea Enchantress	VEHICLESPEC_SEAENCHANTRESS_BASE_SPEC_ITEM	183e006d	30ab010
+model.azure	小海鲨湛蓝	小海鲨湛蓝	Seashark Azure	PROG_VEHICLES_AZURE	e7b0f78a	2f2c010
+model.sedna	小海鲨赛德娜	小海鲨赛德娜	Seashark Sedna	PROG_VEHICLES_SEDNA	08aa12bf	2f2c010
+model.alvinov1	普林西比阿尔维诺V1	普林西比阿尔维诺V1	Security (alvinov1)	PROG_VEHICLES_ALVINOV1	aa04ca1b	2f2c010
+model.eboost	E驰E帆	E驰E帆	Shift-E FAN-E	PROG_VEHICLES_EBOOST	b782fbb2	2f2c010
+model.squalo	诗津思快乐	诗津思快乐	Shitzu Squalo	PROG_VEHICLES_SQUALO	f72559de	2f2c010
+model.shuttle	威皮驳乐	威皮驳乐	Shuttle (custom Progen Emerus)	PROG_VEHICLES_SHUTTLE	60bbffaf	2f2c010
+model.sovereign107	西部君主107	西部君主107	Sovereign 107	PROG_VEHICLES_SOVEREIGN107	0794a2f3	2f2c010
+model.speeder700gt	飙速700GT	飙速700GT	Speeder 700 GT	PROG_VEHICLES_SPEEDER700GT	ec9fc502	2f2c010
+model.sprayer	喷洒机	喷洒机	Sprayer	VEHICLESPEC_SPRAYER_BASE_SPEC_ITEM	78fc475f	30ab010
+model.spreader	撒播机	撒播机	Spreader	VEHICLESPEC_SPREADER_BASE_SPEC_ITEM	3ad64076	30ab010
+model.216cstreamer	流光216-C	流光216-C	Streamer 216-C	VEHICLESPEC_216CSTREAMER_BASE_SPEC_ITEM	291879d0	30ab010
+model.supervolito	超级沃利托	超级沃利托	SuperVolito	VEHICLESPEC_SUPERVOLITO_BASE_SPEC_ITEM	bf2e27ca	30ab010
+model.swamp	冒险家泽地爆冲	冒险家泽地爆冲	Swamp	PROG_VEHICLES_SWAMP	a68ca72f	2f2c010
+model.telehandler	TH42伸缩臂叉车	TH42伸缩臂叉车	TH42 Telehandler	PROG_VEHICLES_TELEHANDLER	9090cbf4	2f2c010
+model.ragno	塔西小蜘蛛	塔西小蜘蛛	Taci Ragno	PROG_VEHICLES_RAGNO	2949d15f	2f2c010
+model.tankercar	罐车	罐车	Tanker	VEHICLESPEC_TANKERCAR_BASE_SPEC_ITEM	f1108618	30ab010
+model.tiptruck	绝致D7700	绝致D7700	Tipper Truck	PROG_VEHICLES_TIPTRUCK	6a4449a6	2f2c010
+model.torlan	惊涛托兰	惊涛托兰	Torlan	PROG_VEHICLES_TORLAN	ce046688	2f2c010
+model.trailerbox	拖车 (trailerbox)	拖车	Trailer (trailerbox)	VEHICLESPEC_TRAILERBOX_BASE_SPEC_ITEM	27ba38b1	30ab010
+model.trailercar	拖车 (trailercar)	拖车	Trailer (trailercar)	VEHICLESPEC_TRAILERCAR_BASE_SPEC_ITEM	978c9ee7	30ab010
+model.trailerfood	拖车 (trailerfood)	拖车	Trailer (trailerfood)	VEHICLESPEC_TRAILERFOOD_BASE_SPEC_ITEM	ed78adee	30ab010
+model.trailerfuel	拖车 (trailerfuel)	拖车	Trailer (trailerfuel)	VEHICLESPEC_TRAILERFUEL_BASE_SPEC_ITEM	1b644f90	30ab010
+model.trailergenerator	拖车 (trailergenerator)	拖车	Trailer (trailergenerator)	VEHICLESPEC_TRAILERGENERATOR_BASE_SPEC_ITEM	ed0206aa	30ab010
+model.trailerjetfuel	拖车 (trailerjetfuel)	拖车	Trailer (trailerjetfuel)	VEHICLESPEC_TRAILERJETFUEL_BASE_SPEC_ITEM	6c96c013	30ab010
+model.trailerlivestock	拖车 (trailerlivestock)	拖车	Trailer (trailerlivestock)	VEHICLESPEC_TRAILERLIVESTOCK_BASE_SPEC_ITEM	3e470834	30ab010
+model.trailermotorbike	拖车 (trailermotorbike)	拖车	Trailer (trailermotorbike)	VEHICLESPEC_TRAILERMOTORBIKE_BASE_SPEC_ITEM	d54aded9	30ab010
+model.trailersmall	拖车 (trailersmall)	拖车	Trailer (trailersmall)	VEHICLESPEC_TRAILERSMALL_BASE_SPEC_ITEM	f395ba8d	30ab010
+model.trailersmoker	拖车 (trailersmoker)	拖车	Trailer (trailersmoker)	VEHICLESPEC_TRAILERSMOKER_BASE_SPEC_ITEM	77d0f825	30ab010
+model.trailertip	拖车 (trailertip)	拖车	Trailer (trailertip)	VEHICLESPEC_TRAILERTIP_BASE_SPEC_ITEM	673fffaf	30ab010
+model.traileruld1	拖车 (traileruld1)	拖车	Trailer (traileruld1)	VEHICLESPEC_TRAILERULD1_BASE_SPEC_ITEM	a81e48b0	30ab010
+model.traileruld2	拖车 (traileruld2)	拖车	Trailer (traileruld2)	VEHICLESPEC_TRAILERULD2_BASE_SPEC_ITEM	2d0eb984	30ab010
+model.trailers	拖车 (trailers)	拖车	Trailers	VEHICLESPEC_TRAILERS_BASE_SPEC_ITEM	b34e1586	30ab010
+model.thrax	特卢菲特拉克斯	特卢菲特拉克斯	Truffade Thrax	PROG_VEHICLES_THRAX	8c81a736	2f2c010
+model.bmx	坚石BMX	坚石BMX	Tuff BMX	PROG_VEHICLES_BMX	9b2f7591	2f2c010
+model.aleutian	威皮阿留申	威皮阿留申	Vapid Aleutian	PROG_VEHICLES_ALEUTIAN	1e29d964	2f2c010
+model.caracara4x4	威皮卡拉卡拉四驱车	威皮卡拉卡拉四驱车	Vapid Caracara 4x4	PROG_VEHICLES_CARACARA4X4	2adb8ea2	2f2c010
+model.dominator	威皮公路霸者	威皮公路霸者	Vapid Dominator	PROG_VEHICLES_DOMINATOR	ced624da	2f2c010
+model.dominator7	威皮公路霸者ASP	威皮公路霸者ASP	Vapid Dominator ASP	PROG_VEHICLES_DOMINATOR7	ac6d0503	2f2c010
+model.dominator9	威皮公路霸者GT	威皮公路霸者GT	Vapid Dominator GT	PROG_VEHICLES_DOMINATOR9	07273a7a	2f2c010
+model.lowline	威皮矮牛	威皮矮牛	Vapid Lowline	PROG_VEHICLES_LOWLINE	9a21708c	2f2c010
+model.montagne	威皮岚山	威皮岚山	Vapid Montagne	PROG_VEHICLES_MONTAGNE	6c2bdc21	2f2c010
+model.montagnepu	威皮岚山皮卡	威皮岚山皮卡	Vapid Montagne Pickup	PROG_VEHICLES_MONTAGNEPU	21b14035	2f2c010
+model.montagnexl	威皮岚山XL	威皮岚山XL	Vapid Montagne XL	PROG_VEHICLES_MONTAGNEXL	ab03c968	2f2c010
+model.reclaimer	威皮追索者	威皮追索者	Vapid Reclaimer	PROG_VEHICLES_RECLAIMER	315b509a	2f2c010
+model.riata	威皮利雅塔	威皮利雅塔	Vapid Riata	PROG_VEHICLES_RIATA	02e02c1d	2f2c010
+model.rumpo	威皮澜波	威皮澜波	Vapid Rumpo	PROG_VEHICLES_RUMPO	b0985881	2f2c010
+model.sandking_4dr	威皮大脚霸王XL	威皮大脚霸王XL	Vapid Sandking XL	PROG_VEHICLES_SANDKING_4DR	22050cba	2f2c010
+model.sandkingxt	威皮大脚霸王XT	威皮大脚霸王XT	Vapid Sandking XT	PROG_VEHICLES_SANDKINGXT	68be683d	2f2c010
+model.shifter	威皮速达	威皮速达	Vapid Shifter	PROG_VEHICLES_SHIFTER	42910c28	2f2c010
+model.speedo	威皮劲速	威皮劲速	Vapid Speedo	PROG_VEHICLES_SPEEDO	7fce9f46	2f2c010
+model.stanierg2	威皮史塔尼亚G2	威皮史塔尼亚G2	Vapid Stanier G2	PROG_VEHICLES_STANIERG2	ab74fb7e	2f2c010
+model.voyager	巡游	巡游	Voyager	VEHICLESPEC_VOYAGER_BASE_SPEC_ITEM	6262bba5	30ab010
+model.cruiser	沃尔特巡航者	沃尔特巡航者	Walter Cruiser	PROG_VEHICLES_CRUISER	b245eee6	2f2c010
+model.crusher	沃尔特破路	沃尔特破路	Walter Crusher	PROG_VEHICLES_CRUSHER	629d57fc	2f2c010
+model.lombike	沃尔特隆班单车	沃尔特隆班单车	Walter Lombike	PROG_VEHICLES_LOMBIKE	acc9249a	2f2c010
+model.nightblade2	西部夜刃	西部夜刃	Western Nightblade	PROG_VEHICLES_NIGHTBLADE2	25405521	2f2c010
+model.zombieb	西部鞭尸者	西部鞭尸者	Western Zombie Bobber	PROG_VEHICLES_ZOMBIEB	f1e183e3	2f2c010
+model.wheelchair	轮椅	轮椅	Wheelchair	VEHICLESPEC_WHEELCHAIR_BASE_SPEC_ITEM	75adb811	30ab010
+model.airbus	威夫勒机场巴士	威夫勒机场巴士	Whiffler Airport Bus	PROG_VEHICLES_AIRBUS	a8974bbf	2f2c010
+model.willard	瞬息	瞬息	Willard	VEHICLESPEC_WILLARD_BASE_SPEC_ITEM	14e2857b	30ab010
+model.windsor2	白金汉温莎敞篷版	白金汉温莎敞篷版	Windsor	PROG_VEHICLES_WINDSOR2	64bbf62f	2f2c010
+model.trailerwyman	怀曼拖车	怀曼拖车	Wyman Trailer	VEHICLESPEC_TRAILERWYMAN_BASE_SPEC_ITEM	95dcb724	30ab010
+model.zion2	绝品APOC	绝品APOC	Übermacht APOC	PROG_VEHICLES_ZION2	30b83c28	2f2c010
+model.fcr	绝品FCR 1000	绝品FCR 1000	Übermacht FCR 1000	PROG_VEHICLES_FCR	1ab936b5	2f2c010
+model.reblagts	绝品瑞巴GTS	绝品瑞巴GTS	Übermacht Rebla GTS	PROG_VEHICLES_REBLAGTS	653fcca9	2f2c010
+weapon.63701876	公爵1922	公爵1922	Duke 1922	WEAPONSPEC_PISTOL_SERVICE_DEFAULT	63701876	30c5010
+weapon.29eb8ae0	美景卡林加.50	美景卡林加.50	Fairview Kalinga .50	WEAPONSPEC_PISTOL_FIFTYCAL_DEFAULT	29eb8ae0	30c5010
+weapon.362c337e	吉拉迪ES9	吉拉迪ES9	Girardi ES9	WEAPONSPEC_PISTOL_MILITARY_DEFAULT	362c337e	30c5010
+weapon.5875b5dc	克洛泽K17	克洛泽K17	Klose K17	WEAPONSPEC_PISTOL_POLYMER_DEFAULT	5875b5dc	30c5010
+weapon.9fcad864	施拉姆DRX	施拉姆DRX	Schlamm DRX	WEAPONSPEC_PISTOL_TACTICAL_DEFAULT	9fcad864	30c5010
+weapon.a0f6d6a7	天蝎座尼珀.38	天蝎座尼珀.38	Scorpio Nipper .38	WEAPONSPEC_PISTOL_CIVILIAN_DEFAULT	a0f6d6a7	30c5010
+weapon.63900e61	公爵野马.357	公爵野马.357	Duke Mustang .357	WEAPONSPEC_REVOLVER_MAGNUM_DEFAULT	63900e61	30c5010
+weapon.b0942fb7	霍克与立德.38	霍克与立德.38	Hawk & Little .38	WEAPONSPEC_REVOLVER_CIVILIAN_DEFAULT	b0942fb7	30c5010
+weapon.796a1f2a	霍克与立德摩根	霍克与立德摩根	Hawk & Little Morgan	WEAPONSPEC_REVOLVER_LONG_DEFAULT	796a1f2a	30c5010
+weapon.a96d4140	天蝎座阿库鲁斯	天蝎座阿库鲁斯	Scorpio Akulus	WEAPONSPEC_REVOLVER_HEAVY_DEFAULT	a96d4140	30c5010
+weapon.40c2bfb8	沃瑟姆WCR1	沃瑟姆WCR1	Wortham WCR1	WEAPONSPEC_REVOLVER_COMPACT_DEFAULT	40c2bfb8	30c5010
+weapon.78f78bad	AdB PD-90	AdB PD-90	AdB PD-90	WEAPONSPEC_SMG_ASSAULT_DEFAULT	78f78bad	30c5010
+weapon.5ea6e528	BZI瓦特拉	BZI瓦特拉	BZI Vatra	WEAPONSPEC_SMG_HEAVY_DEFAULT	5ea6e528	30c5010
+weapon.3b209582	迪弗科技DSG	迪弗科技DSG	Deever Tech DSG	WEAPONSPEC_SMG_TACTICAL_DEFAULT	3b209582	30c5010
+weapon.42a2194a	施拉姆DW-9	施拉姆DW-9	Schlamm DW-9	WEAPONSPEC_SMG_COMBATPDW_DEFAULT	42a2194a	30c5010
+weapon.9b877501	冯·伏厄VF5	冯·伏厄VF5	Vom Feuer VF5	WEAPONSPEC_SMG_COMPACT_DEFAULT	9b877501	30c5010
+weapon.241c85a2	沃瑟姆W-10	沃瑟姆W-10	Wortham W-10	WEAPONSPEC_SMG_MICRO_DEFAULT	241c85a2	30c5010
+weapon.817f229b	掌武9型	掌武9型	Zhang Wu Type 9	WEAPONSPEC_SMG_MACHINE_DEFAULT	817f229b	30c5010
+weapon.f238661c	福穹莫兰德850	福穹莫兰德850	Fortune & Son Moreland 850	WEAPONSPEC_SHOTGUN_PUMPACTION_DEFAULT	f238661c	30c5010
+weapon.2e40179c	吉拉迪AZ1200	吉拉迪AZ1200	Girardi AZ1200	WEAPONSPEC_SHOTGUN_SEMIAUTO_DEFAULT	2e40179c	30c5010
+weapon.a4c51aae	吉拉迪超级400	吉拉迪超级400	Girardi Super400	WEAPONSPEC_SHOTGUN_COMBAT_DEFAULT	a4c51aae	30c5010
+weapon.8a47693c	古德温爆射管12	古德温爆射管12	Goodwin Comshot 12	WEAPONSPEC_SHOTGUN_ASSAULT_DEFAULT	8a47693c	30c5010
+weapon.62315124	科兹洛夫KVGA-12	科兹洛夫KVGA-12	Kozlov KVGA-12	WEAPONSPEC_SHOTGUN_AUTO_DEFAULT	62315124	30c5010
+weapon.6ee185ac	梅森与基恩远射	梅森与基恩远射	Mason & Keen Longshot	WEAPONSPEC_SHOTGUN_DOUBLE_DEFAULT	6ee185ac	30c5010
+weapon.3a7f4de1	舒兹伯利漂泊者	舒兹伯利漂泊者	Shrewsbury Drifter	WEAPONSPEC_SHOTGUN_SBS_DEFAULT	3a7f4de1	30c5010
+weapon.d20c3144	AdB FRA	AdB FRA	AdB FRA	WEAPONSPEC_AUTORIFLE_BATTLE_DEFAULT	d20c3144	30c5010
+weapon.298d4e30	公爵556	公爵556	Duke 556	WEAPONSPEC_AUTORIFLE_CARBINE_DEFAULT	298d4e30	30c5010
+weapon.e685e32f	霍克与立德调停者	霍克与立德调停者	Hawk & Little Mediator	WEAPONSPEC_TACRIFLE_CARBINE_DEFAULT	e685e32f	30c5010
+weapon.1cdd313e	希林格异教徒	希林格异教徒	Hillinger Heathen	WEAPONSPEC_AUTORIFLE_BULLPUP_DEFAULT	1cdd313e	30c5010
+weapon.acbf3e81	希林格M306	希林格M306	Hillinger M306	WEAPONSPEC_TACRIFLE_MARKSMAN_DEFAULT	acbf3e81	30c5010
+weapon.5dd5e66d	科兹洛夫KZ-59	科兹洛夫KZ-59	Kozlov KZ-59	WEAPONSPEC_AUTORIFLE_ASSAULT_DEFAULT	5dd5e66d	30c5010
+weapon.b371b958	冯·伏厄VF-G1	冯·伏厄VF-G1	Vom Feuer VF-G1	WEAPONSPEC_AUTORIFLE_SPECIAL_DEFAULT	b371b958	30c5010
+weapon.77080f3e	沃瑟姆W-14	沃瑟姆W-14	Wortham W-14	WEAPONSPEC_TACRIFLE_HUNTING_DEFAULT	77080f3e	30c5010
+weapon.5694b416	沃瑟姆W-22	沃瑟姆W-22	Wortham W-22	WEAPONSPEC_TACRIFLE_SPORTING_DEFAULT	5694b416	30c5010
+weapon.f6f083a9	美景FF-50	美景FF-50	Fairview FF-50	WEAPONSPEC_SNIPER_HEAVY_DEFAULT	f6f083a9	30c5010
+weapon.2f824957	美景FF-SR	美景FF-SR	Fairview FF-SR	WEAPONSPEC_SNIPER_SERVICE_DEFAULT	2f824957	30c5010
+weapon.13a8dc79	福穹莱尔德350	福穹莱尔德350	Fortune & Son Laird 350	WEAPONSPEC_SNIPER_COUNTRY_DEFAULT	13a8dc79	30c5010
+weapon.3db03763	舒兹伯利SM-69	舒兹伯利SM-69	Shrewsbury SM-69	WEAPONSPEC_SNIPER_HUNTER_DEFAULT	3db03763	30c5010
+weapon.d1882243	AdB M350	AdB M350	AdB M350	WEAPONSPEC_HEAVY_COMBATMG_DEFAULT	d1882243	30c5010
+weapon.f2fb85f4	古德温LMG 6	古德温LMG 6	Goodwin LMG 6	WEAPONSPEC_HEAVY_GPMG_DEFAULT	f2fb85f4	30c5010
+weapon.7115d13a	迪弗科技GLR40	迪弗科技GLR40	Deever Tech GLR40	WEAPONSPEC_LAUNCHED_GRENADE_DEFAULT	7115d13a	30c5010
+weapon.1fef3cbd	豪纳斯H-AT	豪纳斯H-AT	Hauners H-AT	WEAPONSPEC_LAUNCHED_RPG_DEFAULT	1fef3cbd	30c5010
+weapon.9a605b86	希林格爆破者	希林格爆破者	Hillinger Boomer	WEAPONSPEC_LAUNCHED_COMPACTGL_DEFAULT	9a605b86	30c5010
+weapon.82ace2d4	闪光手榴弹	闪光手榴弹	Flash Grenade	WEAPONSPEC_THROWN_FLASHBANG_DEFAULT	82ace2d4	30c5010
+weapon.c24e18bf	破片手榴弹	破片手榴弹	Frag Grenade	WEAPONSPEC_THROWN_GRENADE_DEFAULT	c24e18bf	30c5010
+weapon.517ab3f0	汽油弹	汽油弹	Molotov	WEAPONSPEC_THROWN_MOLOTOV_DEFAULT	517ab3f0	30c5010
+weapon.25eae03c	黏弹	黏弹	Sticky Bomb	WEAPONSPEC_THROWN_BOMB_DEFAULT	25eae03c	30c5010
+weapon.29e48687	棒球棒	棒球棒	Baseball Bat	WEAPONSPEC_MELEE_BAT_DEFAULT	29e48687	30c5010
+weapon.e9578d10	铜质指虎	铜质指虎	Brass Knuckles	WEAPONSPEC_MELEE_KNUCKLE_DEFAULT	e9578d10	30c5010
+weapon.0208ac5f	高尔夫球杆	高尔夫球杆	Golf Club (driver)	WEAPONSPEC_SPORTS_GOLF_DRIVER_DEFAULT	0208ac5f	30c5010
+weapon.2b14d923	高尔夫球杆	高尔夫球杆	Golf Club (iron)	WEAPONSPEC_SPORTS_GOLF_IRON_DEFAULT	2b14d923	30c5010
+weapon.1d1eabbb	高尔夫球杆	高尔夫球杆	Golf Club (putter)	WEAPONSPEC_SPORTS_GOLF_PUTTER_DEFAULT	1d1eabbb	30c5010
+weapon.6d3c24f6	高尔夫球杆	高尔夫球杆	Golf Club (wedge)	WEAPONSPEC_SPORTS_GOLF_WEDGE_DEFAULT	6d3c24f6	30c5010
+weapon.6b992eee	猎刀	猎刀	Hunting Knife	WEAPONSPEC_MELEE_KNIFE_DEFAULT	6b992eee	30c5010
+weapon.ed6e6008	开山刀	开山刀	Machete	WEAPONSPEC_MELEE_MACHETE_DEFAULT	ed6e6008	30c5010
+weapon.25dcbacc	台球杆	台球杆	Pool Cue	WEAPONSPEC_MELEE_POOLCUE_DEFAULT	25dcbacc	30c5010
+weapon.d17e2826	金属探测器	金属探测器	Metal Detector	WEAPONSPEC_TOOL_DETECTOR_DEFAULT	d17e2826	30c5010

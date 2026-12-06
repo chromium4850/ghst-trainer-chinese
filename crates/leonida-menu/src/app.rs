@@ -453,10 +453,38 @@ fn run() {
     let bindings = crate::hotkeys::bindings();
     let hot_keys = Hotkeys::keys(bindings);
     let mut version = 0u64;
+    let mut search_chord_down = false;
+    let mut search_releasing = false;
     loop {
         let now = Instant::now();
+        if let Some(text) = crate::search_dialog::take() {
+            app.menu.set_search_text(&text);
+        }
+        // The native EDIT owns text input while open; do not also interpret its
+        // IME candidate keys as menu navigation or trainer actions.
+        if crate::search_dialog::active() {
+            std::thread::sleep(Duration::from_millis(16));
+            continue;
+        }
+        if search_releasing {
+            if [0x0D, 0x1B, 0x11, b'F'].into_iter().any(crate::poll::down) {
+                std::thread::sleep(Duration::from_millis(16));
+                continue;
+            }
+            search_releasing = false;
+            keys = Keys::default();
+            typed = Typable::default();
+        }
         // The keyboard is read with one of this process's windows in front.
         let focused = crate::poll::focused();
+        let search_chord = focused && crate::poll::down(0x11) && crate::poll::down(b'F');
+        if search_chord && !search_chord_down && app.menu.searching() {
+            crate::search_dialog::open(app.menu.search_text().to_owned());
+            search_releasing = true;
+            search_chord_down = true;
+            continue;
+        }
+        search_chord_down = search_chord;
         let pad = pads.buttons();
         let held = if focused {
             Held::of_keys(crate::poll::held_keys())
@@ -482,13 +510,13 @@ fn run() {
         if let Some(input) = keys.release_rb(pad) {
             changed |= app.handle(input);
         }
-        if focused && app.menu.searching() {
+        if focused && app.menu.searching() && !crate::poll::down(0x11) {
             for input in typable_pressed(&mut typed, now) {
                 changed |= app.handle(input);
             }
         }
         // F1 is VIctory's menu, which reads the same arrows: ours closes and lets the keys go.
-        if yielder.step(app.menu.is_open(), focused && crate::poll::down(VK_F1)) {
+        if yielder.step(app.menu.is_open(), focused && (crate::poll::down(VK_F1) || crate::poll::down(0x79))) {
             changed |= app.handle(Input::Toggle);
             knobs::log("F1: GHST's menu closed for VIctory's F1 menu");
         }

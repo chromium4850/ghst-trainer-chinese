@@ -1,0 +1,398 @@
+Player	玩家
+Character	角色
+Weapons	武器
+Vehicles	车辆
+Boats	船只
+Aircraft	飞行器
+Teleport	传送
+World	世界
+Settings	设置
+Weather	天气
+Time of day	时间
+Customize	车辆改装
+Info	信息
+Attributes	角色属性
+Money	金钱
+More vehicle options	更多车辆选项
+Right	右侧
+Left	左侧
+Full	完整
+Reduced	简化
+Off	关闭
+On	开启
+Story	跟随剧情
+1/4 - Running on Empty	1/4 - 感情耗尽
+2/4 - Not So Hot	2/4 - 关系平淡
+3/4 - Crazy in Love	3/4 - 热恋之中
+4/4 - Hot Together	4/4 - 如胶似漆
+1/4 - Psycho	1/4 - 疯狂
+2/4 - Violent	2/4 - 暴力
+3/4 - Hardened	3/4 - 老练
+4/4 - Professional	4/4 - 专业
+On me	直接给予
+On floor	掉落地面
+Game's own	游戏默认
+Off (cleared)	关闭并清理
+Low	低
+Medium	中
+High	高
+Normal	正常
+Very low	极低
+None	无
+Always on	始终开启
+White	白色
+Black	黑色
+Red	红色
+Orange	橙色
+Yellow	黄色
+Green	绿色
+Blue	蓝色
+Purple	紫色
+Light	浅色
+Dark	深色
+Limo	隐私玻璃
+Health	生命值
+Stamina	体力
+Melee	近战
+Focus	专注
+Weapon set: Basic	武器套装：基础
+Weapon set: Gunslinger	武器套装：枪手
+Weapon set: Heavy	武器套装：重型
+Weapon set: Stealth	武器套装：潜行
+Sunny	晴朗
+Clear	晴空
+Misty	薄雾
+Fog	浓雾
+Clouds	多云
+Overcast	阴天
+Dark overcast	乌云密布
+Drizzle	毛毛雨
+Shower	阵雨
+Rain	降雨
+Thunder	雷电
+Thunderstorm	雷暴
+Hurricane	飓风
+Hail	冰雹
+Sandstorm	沙尘暴
+Extra sunny	艳阳高照
+Foggy	雾天
+Smog	雾霾
+Windy	大风
+Morning	早晨
+Noon	中午
+Evening	傍晚
+Night	夜晚
+Current vehicle	当前车辆
+Repair & clean	修复并清洗
+Flip upright	扶正车辆
+Boost	向前加速
+Invincible vehicle	车辆无敌
+Engine	引擎
+More power	增强动力
+Spawn	生成
+Heal	恢复生命
+God mode	无敌模式
+Infinite ammo	无限弹药
+Infinite stamina	无限体力
+Fast run	快速奔跑
+Bulletproof	防弹
+Fireproof	防火
+Explosion-proof	防爆
+No fall damage	免疫摔落伤害
+No ragdoll	防止跌倒
+Relationship status	恋爱关系等级
+Criminal status	犯罪档案等级
+Wanted level	通缉等级
+Clear wanted level	清除通缉
+Never wanted	永不通缉
+More (v0.4.0)	更多功能
+Invisible	隐身
+Police ignore you	警察无视玩家
+Everyone ignores you	所有人无视玩家
+Super jump	超级跳跃
+Noclip	穿墙飞行
+Freeze in place	固定位置
+Long breath	延长水下呼吸
+Refill vitals and armour	补满生命、体力及护甲
+Explosive bullets	爆炸子弹
+One-shot kills	一击必杀
+Money (ONLINE/RISKY)	金钱（原版高风险项）
+Teleport to waypoint	传送到地图标记
+Save position	保存当前位置
+Saved position	返回保存位置
+Forward 10 m	向前移动10米
+Forward 50 m	向前移动50米
+Up 10 m	向上移动10米
+Down 10 m	向下移动10米
+Nearest vehicle	进入最近车辆
+Go to the other protagonist	传送到另一位主角
+Bring the other protagonist	将另一位主角传送过来
+Save position 2	保存位置2
+Position 2	返回位置2
+Save position 3	保存位置3
+Position 3	返回位置3
+Freeze time	冻结时间
+Slow motion	慢动作
+Clear area	清理周围区域
+Skip mission	跳过当前任务
+Skip checkpoint on fail	失败时允许跳过检查点
+Skip cutscene	跳过过场动画
+Allow mission script patches	允许修改任务脚本
+Inspect (F12)	记录诊断信息 (F12)
+Spawn companion (F10)	生成同伴 (F10)
+Spawn prop (F11)	生成物品 (F11)
+What am I looking at (Shift+F12)	查看面前对象 (Shift+F12)
+Sunrise	日出
+Traffic and people	车辆和行人
+Traffic density	车辆密度
+Pedestrian density	行人密度
+No NPCs	禁止车辆和行人
+No random police	禁止随机警察
+No random trains	禁止随机火车
+No random boats	禁止随机船只
+People flee	行人逃离
+Gravity	重力
+Wind	风速
+Clear screen effects	清除屏幕特效
+Stop camera shake	停止镜头抖动
+Next radio track	下一首电台歌曲
+Natural	恢复自然天气
+Freeze weather	冻结天气
+Hour	小时
+Hour forward	时间前进一小时
+Hour back	时间倒退一小时
+Sync with system	同步电脑时间
+Menu size	菜单大小
+Menu side	菜单位置
+Panel opacity	菜单不透明度
+Motion	菜单动画
+Hotkeys	快捷键
+Stars	星标说明
+About	关于
+Fix tyres	修复轮胎
+Bulletproof tyres	防弹轮胎
+Auto repair	自动修车
+Invisible vehicle	车辆隐身
+Seatbelt	安全带
+Open doors	打开所有车门
+Shut doors	关闭所有车门
+Lock doors	锁定车门
+Unlock doors	解锁车门
+Lights	车灯
+Windows down	降下车窗
+Windows up	升起车窗
+Vehicle jump	车辆跳跃
+Instant stop	立即停车
+Power multiplier	动力倍率
+Top speed limit	最高速度限制
+Dirt	车辆脏污程度
+Enter nearest vehicle	进入最近车辆
+Explode vehicle	引爆当前车辆
+NOS	氮气加速
+NOS strength	氮气加速强度
+JUGGERNAUT	横冲直撞
+JUGGERNAUT strength	撞飞车辆强度
+Nitrous	安装并补充氮气
+Max all performance	性能全部升级（未实现）
+Wheel kits	轮毂套件（未实现）
+Cosmetics	车辆外观
+Primary colour	主色
+Secondary colour	副色
+Random custom	随机改装
+Stock	恢复原厂
+Neon front	前部霓虹灯
+Neon sides	侧面霓虹灯
+Neon rear	后部霓虹灯
+Neon colour	霓虹灯颜色
+Light colour	车灯颜色
+Window tint	车窗颜色
+Position	坐标
+Speed	速度
+FPS	更新帧率
+Lucia	露西亚
+Jason	杰森
+Yourself	原来的角色
+Amount	金额
+Add money (ONLINE/RISKY)	增加金钱（高风险）
+Set cash past $20,000 (RISKY)	突破两万现金限制（高风险）
+Give to	给予方式
+Give loadout (F6)	给予武器套装 (F6)
+Give loadout	给予武器套装
+Pistols	手枪
+Rifles	步枪
+Shotguns	霰弹枪
+SMGs	冲锋枪
+Sniper rifles	狙击步枪
+Throwables	投掷物
+Heavy	重型武器
+Ready	就绪
+Starting	启动中
+Starting...	启动中...
+Select	选择
+Back	返回
+Close	关闭
+Adjust	调整
+Change	调整
+Navigate	移动
+Search	搜索
+Filter	筛选
+Next tab	下一分类
+Previous tab	上一分类
+Tabs	分类
+Page	翻页
+Type to search	输入英文搜索
+No matches	没有匹配项
+Locked	未解锁
+Unavailable	不可用
+Fixes the vehicle you're in.	修复你当前乘坐的车辆。
+Puts it back on its wheels.	将翻倒的车辆扶正。
+Shoots it forward.	让当前车辆向前加速。
+The vehicle you're in takes no damage.	当前乘坐的车辆不会受到伤害。
+Starts or stops the engine; a stopped engine stays off.	启动或关闭引擎；关闭后保持熄火。
+Half again the top speed and pull.	将最高速度和动力提高约一半。
+NOS, JUGGERNAUT, doors, lights, tyres, customize and more.	氮气、撞飞车辆、车门、车灯、轮胎和改装等选项。
+Full health and vitals (the game's natives; the health cheat if they did not fill it).	补满生命及各项状态；优先调用游戏接口。
+You take no damage from anything. Hotkey Ctrl+Shift+F5 (VIper: F9).	免疫各种伤害。快捷键 Ctrl+Shift+F5。
+No reloading, and ammo never runs out.	无需换弹，弹药不会耗尽。
+Sprint and swim without tiring.	奔跑和游泳不会消耗体力。
+Sprint half again as fast.	奔跑速度提高约一半。
+Guns don't hurt you.	枪械不会对你造成伤害。
+Fire doesn't hurt you.	火焰不会对你造成伤害。
+Explosions don't hurt you.	爆炸不会对你造成伤害。
+Falls don't hurt you.	高处摔落不会造成伤害。
+You stay on your feet when hit.	受到攻击时保持站立。
+Play as any ped in the game. Type to filter the list.	切换游戏中的角色模型；输入英文筛选。
+Pin Jason & Lucia's relationship (1-4), or leave it to the story.	固定两位主角的关系等级，或由剧情决定。
+Pin Jason & Lucia's criminal profile (1-4), or leave it to the story.	固定犯罪档案等级，或由剧情决定。
+Set the wanted level (0-6 stars); applies at once.	立即设置通缉等级，范围为0至6星。
+Lose the police at once. Hotkey Shift+F5 (VIper: F7).	立即清除通缉。快捷键 Shift+F5。
+The police never come after you. Hotkey Shift+F6 (VIper: F8).	阻止警察通缉。快捷键 Shift+F6。
+Nobody sees you.	使玩家隐身。
+The police look the other way.	警察不再理会玩家。
+Nobody reacts to you.	其他人不再对玩家作出反应。
+Jumps throw you high and far.	跳得更高、更远。
+Fly through anything: W/S along the view, Space/Ctrl up and down, Shift faster.	穿墙飞行：W/S前后，空格/Ctrl升降，Shift加速。
+You cannot be moved.	将玩家固定在当前位置。
+Stay under water far longer.	大幅延长水下屏息时间。
+Every vital (health, stamina, armour) to its maximum.	补满生命、体力和护甲等状态。
+What you shoot at blows up.	射击命中处发生爆炸。
+People you shoot at go down at once.	射击命中的人物立即倒下。
+Lucia's and Jason's attribute ranks (gta6master's way).	设置露西亚和杰森的角色属性等级。
+Off unless money = yes under [risky] in ghst-trainer.ini.	默认禁用；需在配置的 [risky] 下设置 money = yes。
+Takes you to the waypoint on your map.	将玩家传送到地图上设置的标记点。
+Remember where you are.	记录当前位置。
+Back to the remembered place.	返回之前保存的位置。
+A short hop forward.	向前传送一小段距离。
+A long hop forward (the vehicle with you).	向前传送50米，乘坐的车辆也会一起移动。
+Straight up.	向上移动10米。
+Straight down.	向下移动10米。
+Into the driver's seat of the closest vehicle within 50 m.	进入50米内最近车辆的驾驶座。
+Next to Jason or Lucia, whoever you are not.	传送到另一位主角身边。
+The other one to beside you.	将另一位主角传送到你身边。
+Remember this place in slot 2.	将当前位置保存到位置2。
+Back to slot 2.	返回保存的位置2。
+Remember this place in slot 3.	将当前位置保存到位置3。
+Back to slot 3.	返回保存的位置3。
+The clock stands still.	暂停游戏时间流逝。
+Pick the weather.	选择游戏天气。
+Everything at 0.3 speed.	将游戏速度设为正常的0.3倍。
+Removes the traffic and people around you.	移除周围的环境车辆和行人。
+Passes and skips the current story mission. Needs Allow mission script patches.	通过并跳过当前任务；需先允许修改任务脚本。
+Always show Skip Checkpoint on the mission fail screen. Needs Allow mission script patches; waits for a mission.	任务失败时显示跳过检查点；需允许任务脚本修改。
+Skips the current cutscene (forced when mission script patches are allowed).	跳过当前过场；允许脚本修改时尝试强制跳过。
+Needed by Skip mission and Skip checkpoint on fail (and lets Skip cutscene force one). The same switch as in Settings; off by default.	跳过任务和检查点所需开关，与设置页同步，默认关闭。
+Any hour, an hour on or back, the PC's clock.	设置小时、前进或倒退时间、同步电脑时间。
+Writes what the trainer sees of you and the world to ghst-trainer.log.	将玩家和世界的诊断信息写入 ghst-trainer.log。
+A person ahead of you, facing you.	在前方生成一个面向你的角色。
+A prop on the ground ahead of you.	在前方地面生成一个物品。
+What lies straight ahead of you.	检查正前方的对象。
+The time of day to 6:00.	将游戏时间设为早上6点。
+One choice for both. Off (cleared) stops new traffic and people and once asks the game to remove vehicles within 50 m (the flag fro-trainer saw actually clear cars; ViceMenu's flag 0 cleared nothing). People in that radius, and anything further away, may stay until the game removes them. Low 25%, Medium 50%, High 150%. Game's own leaves it to the two sliders and No NPCs below.	同时控制车辆和行人：低25%、中50%、高150%。关闭时清理附近车辆；已存在的行人可能暂时保留。
+How much traffic (1x is the game's own). Used when Traffic and people is Game's own, and No NPCs is off.	车辆密度：1倍为默认。仅在总密度为默认且未禁止NPC时生效。
+How many people about (1x is the game's own). Used when Traffic and people is Game's own, and No NPCs is off.	行人密度：1倍为默认。仅在总密度为默认且未禁止NPC时生效。
+No traffic and nobody about. Still applies when Traffic and people is Low, Medium or High.	禁止环境车辆和行人，优先于上面的密度设置。
+No police cars on patrol.	禁止随机巡逻警车。
+No trains.	禁止随机火车。
+No boats.	禁止随机船只。
+Everyone runs from you.	让周围的人逃离玩家。
+Lighter gravity for everything.	降低世界重力。
+How hard it rains.	调整降雨强度。
+Wind speed.	调整风速。
+Removes screen filters.	移除屏幕滤镜和特效。
+Steadies the camera.	停止镜头抖动。
+Skips the song.	跳过当前电台歌曲。
+Position, speed, health, wanted level and FPS.	查看坐标、速度、生命值、通缉和更新帧率。
+Pick the weather; it stays until Natural.	选择固定天气，选择自然天气后恢复正常。
+The weather follows its own cycle again.	恢复游戏的自然天气变化。
+The weather does not change.	保持当前天气不变。
+Set the time of day. Not while the game is still loading.	设置游戏时间；请在进入游戏世界后使用。
+One hour on.	时间前进一小时。
+One hour back.	时间倒退一小时。
+The time of day follows the PC's clock.	游戏时间跟随电脑时钟。
+The menu's size against the picture's height.	按屏幕高度调整菜单大小。
+Which side of the picture the menu sits on (top right by default).	选择菜单显示在左侧或右侧，默认为右上角。
+How solid the glass panel is. 90% keeps text readable on a bright scene.	调整菜单不透明度，90%通常能保持文字清晰。
+Full plays every animation; Reduced skips all but the selection plate; Off jumps instantly.	完整动画、仅保留选中动画，或关闭全部动画。
+Off by default. Skip mission and Skip checkpoint on fail patch story-script bytes and can clash with other mods.	默认关闭。跳过任务和检查点会修改剧情脚本，可能与其他模组冲突。
+The keys in use (change them in ghst-trainer.ini beside the DLL).	显示快捷键；可在 DLL 旁的 ghst-trainer.ini 中修改。
+Green = new and checked. Orange = new or changed: test it in the game. Red = broken. Grey = pending (waiting on something). They can combine.	绿色：新增且已检查；橙色：待实测；红色：故障；灰色：待实现。可同时出现。
+What this menu is.	查看修改器信息。
+Mends every burst tyre.	修复所有爆胎。
+Tyres never burst.	防止轮胎被打爆。
+Keeps the vehicle you're in fixed.	持续修复当前乘坐的车辆。
+Nobody sees the vehicle you're in.	隐藏当前乘坐的车辆。
+You never fall off a bike or out through the windscreen.	防止从摩托车上摔落或撞破挡风玻璃飞出。
+Opens every door.	打开全部车门。
+Shuts every door.	关闭全部车门。
+Locks the vehicle.	锁定当前车辆。
+Unlocks the vehicle.	解锁当前车辆。
+Headlights normal, always on, or off (Off uses the earlier games' value; test it).	车灯正常、始终开启或关闭；关闭功能待实测。
+Rolls every window down.	降下所有车窗。
+Rolls every window up.	升起所有车窗。
+Throws the vehicle up and on.	让车辆向上并向前跳跃。
+Stops the vehicle dead.	立即停止车辆。
+The game's cheat power increase for the vehicle you're in (1x is stock).	调整当前车辆动力，1倍为原厂。
+Caps the vehicle's speed; 0 is no limit.	限制车辆最高速度；0为不限速。
+How dirty the vehicle is (0 clean, 15 filthy).	车辆脏污程度：0为干净，15为最脏。
+Puts you in the driver's seat of the closest vehicle within 50 m.	进入50米内最近车辆的驾驶座。
+Blows up the vehicle you're in (get out first).	引爆当前车辆，请先下车。
+While on, hold the NOS key (Left Shift; nos_key in ghst-trainer.ini) in a vehicle to boost.	开启后，驾驶时按住左Shift加速；按键可在配置中修改。
+How hard NOS pushes.	调整氮气加速力度。
+While you are driving: your vehicle takes no damage and throws the cars it meets out of the way (within 8 m). v0.4.6: wakes a car before pushing it; the log says what it did.	驾驶时车辆无敌，并将8米内遇到的车辆撞开。
+How hard other cars are thrown (used while JUGGERNAUT is on).	横冲直撞开启时，调整撞飞其他车辆的力度。
+Nitrous, performance and simple cosmetics.	氮气、性能和外观选项，部分功能尚未实现。
+Fits the game's nitrous part to the vehicle you're in and keeps it full while on (gta6master's way).	为当前车辆安装游戏原生氮气装置，并持续补满。
+Every performance mod at its best (dimmed: no mod natives in this game).	性能全部升级；游戏接口缺失，当前禁用。
+Wheel type and rims (dimmed: no wheel natives in this game).	轮胎和轮毂；游戏接口缺失，当前禁用。
+Dimmed until verified: this game's native table (NativeDB 1.0.2.1) has no native to turn a neon zone on or to set a neon colour (only SUPPRESS_NEONS_ON_VEHICLE, which hides neons). Front, sides and rear need three such natives.	当前禁用：缺少经过验证的霓虹灯开关和颜色接口。
+Dimmed: it set the headlight colour (not neon) through an unverified native, and the game crashed after the fifth change in v0.4.2.	当前禁用：未验证的车灯颜色接口曾导致游戏崩溃。
+Where you are, in the footer and the log.	在底部和日志中显示当前位置。
+How fast you (or your vehicle) go.	查看玩家或车辆的当前速度。
+Your health of its maximum.	查看当前生命值和上限。
+Your wanted level and its maximum.	查看当前通缉等级和上限。
+The game's updates per second, as the trainer counts them.	显示修改器统计的每秒游戏更新次数。
+How much Add money or Set cash adds (Add money: batches of at most $100,000, each checked).	选择增加的金额；普通加钱会分批执行并检查结果。
+Story wallet through the game's inventory reward (gta6master's way), up to the game's $20,000 cash limit. Off unless money = yes under [risky] in ghst-trainer.ini; every step is logged. Single player only.	通过游戏奖励增加剧情现金，最高两万美元。需启用 money = yes，仅限单人。
+BACK UP YOUR SAVE FIRST. Writes the cash amount itself (KillianG's way): adds Amount, up to $2,000,000. The game may reset or refuse cash over $20,000 (not tried in game yet); GHST reads it back 5 s later. Off unless money = yes; story mode only (Jason or Lucia); every step is logged.	先备份存档。直接增加现金，最高两百万；超额可能被游戏重置或拒绝，五秒后检查结果。
+Move	移动
+Erase	删除
+Type	输入
+Clear search	清空搜索
+Check the spelling, or clear the search.	检查拼写或清空搜索内容。
+models	车型
+Back to your own character (the model you had when you first swapped).	恢复本次游戏第一次切换前的角色模型。
+On me: the weapon goes into your inventory. On floor: it is dropped as a pickup you can walk over (at your feet). Kept in ghst-trainer.ini. Left, Right or Enter flips it.	直接放入背包，或掉在脚边拾取；左右或回车切换，自动保存设置。
+The game's own cheat weapon set, given to you (ViceMenu's way).	给予游戏内置的作弊武器套装。
+The weapons set in ghst-trainer.ini (or a pistol, rifles, a shotgun and an SMG), with ammo, or as pickups if Give to is On floor.	给予配置文件指定的武器和弹药；可选择直接领取或掉落拾取。
+Stars: green = new and checked, orange = new or changed (test it in the game), red = broken, grey = pending (waiting on something). They can combine.	绿色：已检查；橙色：待实测；红色：故障；灰色：待实现。可同时出现。
+Use Left and Right to change it.	用左右方向键调整。
+while selected	选中时
+Launcher	发射器
+Pistol	手枪
+Revolver	左轮手枪
+Rifle	步枪
+SMG	冲锋枪
+Shotgun	霰弹枪
+Sniper	狙击枪
+Thrown	投掷物
+Tool	工具

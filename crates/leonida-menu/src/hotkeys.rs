@@ -15,7 +15,8 @@ pub const VK_F1: u8 = 0x70;
 /// Keys VIctory-NVIDIA (and Foxhound) answer to themselves: F1 menu, F2 explainer, F3 panel, F7/F8 flushes and the
 /// vehicle camera, F9 mouse capture and frame capture, `[` and `]` mouse sensitivity. A hotkey on one of them would
 /// also do VIctory's thing, so none may be bound there.
-pub const VICTORY_KEYS: [u8; 8] = [0x70, 0x71, 0x72, 0x76, 0x77, 0x78, 0xDB, 0xDD];
+// This Larp build also reserves F10 for the host settings overlay.
+pub const VICTORY_KEYS: [u8; 9] = [0x70, 0x71, 0x72, 0x76, 0x77, 0x78, 0x79, 0xDB, 0xDD];
 
 /// A key with the modifiers that must be held with it (and no others).
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -121,7 +122,7 @@ pub fn parse_chord(text: &str) -> Result<Chord, String> {
 pub fn refused(chord: Chord) -> Option<String> {
     if VICTORY_KEYS.contains(&chord.vk) {
         return Some(format!(
-            "{} is VIctory-NVIDIA's own key",
+            "{} is reserved by the host (VIctory-NVIDIA / Larp)",
             key_name(chord.vk)
         ));
     }
@@ -176,14 +177,14 @@ pub const ACTIONS: [Action; 9] = [
     },
     Action {
         name: "invincible",
-        default: Chord::shift(0x79),
+        default: Chord { vk: 0x74, shift: true, ctrl: true, alt: false },
         viper: "F9",
         item: "player.god",
         toggle: true,
     },
     Action {
         name: "spawn_companion",
-        default: Chord::key(0x79),
+        default: Chord { vk: 0x75, shift: true, ctrl: true, alt: false },
         viper: "F10",
         item: "world.companion",
         toggle: false,
@@ -366,7 +367,7 @@ mod tests {
         assert_eq!(
             b.describe(),
             "F5 spawn_vehicle, F6 give_weapons, Shift+F5 clear_wanted, Shift+F6 never_wanted, \
-             Shift+F10 invincible, F10 spawn_companion, F11 spawn_prop, F12 inspect, Shift+F12 look"
+             Ctrl+Shift+F5 invincible, Ctrl+Shift+F6 spawn_companion, F11 spawn_prop, F12 inspect, Shift+F12 look"
         );
         for vk in VICTORY_KEYS {
             assert!(

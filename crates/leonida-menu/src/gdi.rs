@@ -6,7 +6,7 @@
 
 use windows_sys::Win32::Graphics::Gdi::{
     ANTIALIASED_QUALITY, CLIP_DEFAULT_PRECIS, CreateCompatibleDC, CreateFontW, DEFAULT_CHARSET,
-    DEFAULT_PITCH, DeleteDC, DeleteObject, FIXED, FW_BLACK, FW_BOLD, FW_NORMAL, FW_SEMIBOLD,
+    DEFAULT_PITCH, DeleteDC, DeleteObject, FIXED, FW_BLACK, FW_BOLD, FW_NORMAL,
     GGO_GRAY8_BITMAP, GLYPHMETRICS, GetGlyphOutlineW, GetTextMetricsW, MAT2, OUT_TT_PRECIS,
     SelectObject, TEXTMETRICW,
 };
@@ -28,8 +28,8 @@ impl FontSource for Gdi {
     fn atlas(&self, face: Face, px: u32) -> Atlas {
         let tries = match face {
             Face::Display => &[("Segoe UI Black", FW_BLACK), ("Segoe UI", FW_BOLD)][..],
-            Face::Body => &[("Segoe UI", FW_NORMAL)][..],
-            Face::Bold => &[("Segoe UI Semibold", FW_SEMIBOLD), ("Segoe UI", FW_BOLD)][..],
+            Face::Body => &[("Microsoft YaHei", FW_NORMAL), ("SimSun", FW_NORMAL)][..],
+            Face::Bold => &[("Microsoft YaHei", FW_BOLD), ("SimSun", FW_BOLD)][..],
         };
         tries
             .iter()
@@ -79,7 +79,8 @@ fn made(name: &str, weight: i32, px: u32) -> Option<Atlas> {
         let mut metrics: TEXTMETRICW = std::mem::zeroed();
         GetTextMetricsW(dc, &mut metrics);
         let mut glyphs = Vec::with_capacity(95);
-        for c in 32u32..=126 {
+        let mut unicode = std::collections::BTreeMap::new();
+        for c in (32u32..=126).chain(crate::i18n::characters().into_iter().map(u32::from)) {
             let mut gm: GLYPHMETRICS = std::mem::zeroed();
             let size = GetGlyphOutlineW(
                 dc,
@@ -91,7 +92,7 @@ fn made(name: &str, weight: i32, px: u32) -> Option<Atlas> {
                 &identity,
             );
             if size == GDI_ERROR {
-                glyphs.push(Glyph::default());
+                if c <= 126 { glyphs.push(Glyph::default()); }
                 continue;
             }
             let (w, h) = (gm.gmBlackBoxX, gm.gmBlackBoxY);
@@ -118,14 +119,19 @@ fn made(name: &str, weight: i32, px: u32) -> Option<Atlas> {
                     .collect();
             }
             let blank = alpha.is_empty();
-            glyphs.push(Glyph {
+            let glyph = Glyph {
                 width: if blank { 0 } else { w },
                 height: if blank { 0 } else { h },
                 left: gm.gmptGlyphOrigin.x,
                 top: gm.gmptGlyphOrigin.y,
                 advance: i32::from(gm.gmCellIncX),
                 alpha,
-            });
+            };
+            if c <= 126 {
+                glyphs.push(glyph);
+            } else if let Some(ch) = char::from_u32(c) {
+                unicode.insert(ch, glyph);
+            }
         }
         SelectObject(dc, old);
         DeleteObject(font);
@@ -135,6 +141,7 @@ fn made(name: &str, weight: i32, px: u32) -> Option<Atlas> {
         }
         Some(Atlas {
             glyphs,
+            unicode,
             ascent: metrics.tmAscent,
             descent: metrics.tmDescent,
         })
@@ -153,5 +160,16 @@ mod tests {
         assert!(g.width > 4 && g.height > 4 && g.alpha.contains(&255));
         assert!(a.measure("Leonida") > 40);
         assert!(a.glyph(' ').unwrap().advance > 0);
+    }
+
+    #[test]
+    fn chinese_glyphs_are_real_and_measured_consistently() {
+        let a = Gdi.atlas(Face::Body, 22);
+        for ch in crate::i18n::characters() {
+            let glyph = a.unicode.get(&ch).expect("missing Chinese glyph");
+            assert!(glyph.advance > 0 && !glyph.alpha.is_empty(), "empty glyph: {ch}");
+            assert_ne!(glyph.alpha, a.glyph('?').unwrap().alpha, "fallback glyph: {ch}");
+        }
+        assert_eq!(a.measure("God mode"), a.measure("无敌模式"));
     }
 }
