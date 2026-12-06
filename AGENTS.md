@@ -5,7 +5,7 @@
 - Repository: https://github.com/chromium4850/ghst-trainer-chinese
 - Unofficial GPL-3.0-or-later derivative of yrndeen/ghst-trainer v0.4.6.
 - Preserve upstream history, author credits, LICENSE, NOTICE and third-party notices.
-- Communicate with the maintainer in Chinese. Keep README.md and README.zh-CN.md equivalent.
+- Communicate with the maintainer in Chinese. README.md is Simplified Chinese (the repository default); README.en.md is English. Keep both equivalent.
 
 ## Behavior to preserve
 

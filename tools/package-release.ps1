@@ -15,7 +15,7 @@ $out = (Resolve-Path $Output).Path
 $package = Join-Path $out 'package'
 New-Item -ItemType Directory -Path $package | Out-Null
 Copy-Item $dllPath "$package/ghst-trainer.dll"
-foreach ($file in @('README.md','README.zh-CN.md','LICENSE','NOTICE.md','THIRD_PARTY.md','LICENSE-pinyin.txt','ghst-trainer.example.ini','ghst-trainer-vehicles.example.txt')) {
+foreach ($file in @('README.md','README.en.md','LICENSE','NOTICE.md','THIRD_PARTY.md','LICENSE-pinyin.txt','ghst-trainer.example.ini','ghst-trainer-vehicles.example.txt')) {
     Copy-Item (Join-Path $root $file) $package
 }
 Copy-Item "$root/ghst-trainer.example.ini" "$package/ghst-trainer.ini"
