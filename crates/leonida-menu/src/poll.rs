@@ -43,14 +43,14 @@ pub struct Pads {
 impl Pads {
     pub fn buttons(&mut self) -> u16 {
         let mut all = 0;
-        for slot in 0..4 {
-            if self.empty_until[slot].is_some_and(|t| Instant::now() < t) {
+        for (slot, empty_until) in self.empty_until.iter_mut().enumerate() {
+            if empty_until.is_some_and(|t| Instant::now() < t) {
                 continue;
             }
             let mut state: XINPUT_STATE = XINPUT_STATE::default();
             // SAFETY: room for the state.
             if unsafe { XInputGetState(slot as u32, &mut state) } != 0 {
-                self.empty_until[slot] = Some(Instant::now() + EMPTY_RECHECK);
+                *empty_until = Some(Instant::now() + EMPTY_RECHECK);
                 continue;
             }
             all |= state.Gamepad.wButtons;

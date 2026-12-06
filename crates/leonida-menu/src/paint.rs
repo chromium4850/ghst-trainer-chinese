@@ -453,7 +453,7 @@ fn scale_alpha(c: Colour, factor: f32) -> Colour {
 fn wrap(atlas: &Atlas, text: &str, width: i32) -> Vec<String> {
     let translated = crate::i18n::translate(text);
     let text = translated.as_ref();
-    if text.chars().any(|c| !c.is_ascii()) {
+    if !text.is_ascii() {
         let mut lines = Vec::new();
         let mut line = String::new();
         for ch in text.chars() {

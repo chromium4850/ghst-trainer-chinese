@@ -385,7 +385,7 @@ mod tests {
         assert_eq!(c.keys.0[8], None);
         assert_eq!(
             c.keys.0[2],
-            Some(Chord::shift(0x74)),
+            Some(crate::hotkeys::parse_chord("Ctrl+3").unwrap()),
             "F8 is VIctory's: kept"
         );
         assert_eq!(c.vehicle, "airgator");

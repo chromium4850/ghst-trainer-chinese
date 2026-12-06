@@ -1,376 +1,137 @@
-# GHST Trainer
+# GHST Trainer Chinese
 
-> **GHST Trainer Chinese — unofficial derivative based on upstream v0.4.6.**
-> This repository preserves the original Git history, copyright notices and GPL-3.0-or-later license.
-> Local changes add Simplified Chinese localization, Chinese/pinyin search and Larp compatibility fixes.
-> See [简体中文说明](README.zh-CN.md) for the derivative's features, controls and build instructions.
+English | [简体中文](README.zh-CN.md)
 
-A trainer menu for GTA VI on [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA), as a drop-in mod
-DLL: [VIper](https://github.com/viper-community/viper)'s trainer menu (its pages, rows and hotkeys) on the F4 menu
-from [Mandy](https://github.com/ProjectLeonida/mandy), with Pixel's Afterimage look (an ink-glass panel, ecto and
-sodium accents, no purple). You don't patch
-VIctory: VIctory loads every DLL in its mods folder before the game starts.
+An **unofficial derivative** of [yrndeen/ghst-trainer](https://github.com/yrndeen/ghst-trainer) **v0.4.6**, written in Rust, supporting the Windows x64 mod loaders in **Darner and Larp**.
 
-Single player only. It doesn't contain or download any game files, and it doesn't go online.
+Repository: https://github.com/chromium4850/ghst-trainer-chinese
 
-Repository: <https://github.com/yrndeen/ghst-trainer> (formerly `yrndeen/leonida-trainer`; the old URL redirects).
+Original Git history, author/contributor credits and **GPL-3.0-or-later** licensing are preserved. Chinese localization, search and compatibility modifications started on 2026-12-06. This is not an official upstream Chinese edition. No game files are included.
 
-## Install
+## Features and compatibility
 
-1. Get `ghst-trainer.dll` from the latest [release](https://github.com/yrndeen/ghst-trainer/releases/latest) (or the
-   `ghst-trainer` artifact of the latest [build](https://github.com/yrndeen/ghst-trainer/actions/workflows/build.yml)).
-2. Copy it to `%LOCALAPPDATA%\victory\mods` (paste that into Explorer's address bar; create the `mods` folder if
-   it isn't there). If you set `VICTORY_HOME`, use `%VICTORY_HOME%\mods` instead.
-   **If you had `leonida-trainer.dll` there, delete it**: two trainers would both hook the game.
-3. Optional: copy `ghst-trainer.example.ini` beside it as `ghst-trainer.ini` to change the hotkeys, F5's vehicle
-   and F6's weapons.
-4. Start the game through VIctory as usual. VIctory's console should say `Mod ghst-trainer loaded (...)`.
+- Simplified Chinese menus and official vehicle/weapon names mapped by internal ID; no category suffixes on weapon names.
+- Search Chinese labels, English names and internal IDs; full pinyin, initials and Windows Chinese IME input.
+- Player, Character, Weapons, Vehicles, Boats, Aircraft, Teleport, World and Settings pages.
+- Recognizes `darner-image-*.dll` and `larp-image-*.dll`.
+- Overlay stacking fix; yields input to Larp's F10 settings panel.
 
-**Money** is off unless you add `money = yes` under `[risky]` in `ghst-trainer.ini` (beside the DLL). The
-example ini, `ghst-trainer.example.ini`, ships in the release zip: copy it as `ghst-trainer.ini` and change that line.
-Read "Known risks" first. The game lets the player carry at most **$20,000** in cash; GHST adds up to that
-limit and says so when you are already at it.
+**Validation:** the earlier Chinese-search DLL was installed on Larp v1.1.8. Automated tests and successful builds do not establish that every feature works in-game. Darner loader/image recognition is supported in source, but this Chinese-search version has not completed in-game validation on Darner. IME candidates, controller interactions and other runner versions still require runtime testing. Compatibility with arbitrary future versions is not guaranteed.
 
-**Set cash past $20,000 (RISKY)**, from v0.4.4, is a second row under Player > Money. **Back up your save first.**
-It writes the cash amount itself (KillianG's way) and adds the chosen Amount, up to $2,000,000. The game may put the
-amount back, refuse it in a purchase, or not save it: that has not been tried in game yet. GHST reads the cash again
-5 s after writing and says whether it was kept. Same `money = yes` switch; Jason or Lucia only.
+## Download
 
-### Using GHST with Darner
+Download `ghst-trainer-chinese-VERSION-windows-x64.zip` from [Releases](https://github.com/chromium4850/ghst-trainer-chinese/releases). Contents:
 
-[Darner](https://codeberg.org/TrustNo1-Coder/Darner) is VIctory's renamed successor, and it loads mods the same way. From v0.4.1, GHST
-recognises Darner's copy of the game (`darner-image-*.dll`) as well as VIctory's (`victory-image-*.dll`).
-
-1. Put `ghst-trainer.dll` in `%LOCALAPPDATA%\darner\mods`, or `%DARNER_HOME%\mods` if you set `DARNER_HOME`.
-   Create the `mods` folder if it isn't there. If Darner moved an old `%LOCALAPPDATA%\victory` folder, that old
-   path is now a link to the same folder.
-2. The ini is optional. If you want one, `ghst-trainer.ini` goes beside the DLL, in the same `mods` folder, and
-   so does `ghst-trainer.log`.
-3. Start the game with Darner. Its console should say `Mod ghst-trainer loaded (...)`. The log's first line names
-   the host program and the loader, and the `init:` lines say `mapped by Darner`.
-
-Checked against Darner v2026.12.01.02's source code, but GHST v0.4.1 has **not been tried in the game under Darner** yet. If a row says `Not yet (step N of 4, ...)`, send
-`ghst-trainer.log` with it: the step shows how far GHST got.
-
-**Uninstall:** delete `ghst-trainer.dll` (and `ghst-trainer.ini`, `ghst-trainer.log` if there) from the mods
-folder. Nothing else is changed: no game files, no settings and no VIctory files.
-
-## Menu keys
-
-| Key | Pad | What it does |
-|---|---|---|
-| **F4** | RB + d-pad left | Open or close the menu |
-| **Up / Down** (or numpad 8 / 2) | d-pad up / down | Move |
-| **Left / Right** (or numpad 4 / 6) | d-pad left / right | Change a value; on a long list, a page up or down |
-| **Enter** (or numpad 5) | A | Select or switch on and off |
-| **Tab** (or numpad 9) | RB (on release) | Next tab |
-| **Shift+Tab** (or numpad 7) | LB | Previous tab |
-| **Letters, digits, space, -** | | On a searchable page (vehicles, weapons, characters): type to filter |
-| | Y | Jump to the next first-letter group on a long list |
-| **Backspace** (or numpad 0) | B | On a searchable page, delete the last letter of the filter; if it is empty, go back |
-| **F1** | | Closes GHST's menu, so VIctory's own F1 menu gets the keys |
-
-While the menu is open the game doesn't see these keys and buttons, so the arrows don't move the camera or the
-character. On a searchable page, letters, digits, space and minus are hidden too, only while that page is open
-(the live search field is always focused; same as v0.3.0). RB+d-pad left still closes the menu; that RB press
-does not also change tabs (Tab Next fires on RB release, and only if Left was not held). Everything else
-(WASD, the mouse, every other key) still reaches the game and VIctory. A key that closed
-the menu stays hidden from the game until you let it go. While the menu is closed nothing is hidden.
-
-## Hotkeys
-
-VIper's trainer hotkeys, moved off the keys VIctory uses itself (F1, F2, F3, F7, F8, F9, `[`, `]`). They work with
-the menu closed, are never hidden from the game, and can be changed or switched off in `ghst-trainer.ini`.
-
-| GHST key | VIper's key | What it does |
-|---|---|---|
-| **F5** | F5 | Spawn the vehicle set in `ghst-trainer.ini` (default `sanchez`) |
-| **F6** | F6 | Give the weapons set in `ghst-trainer.ini` (default: Duke 1922, Wortham W-14, Kozlov KZ-59, Fortune & Son Moreland 850, Wortham W-10) |
-| **Shift+F5** | F7 | Clear wanted level |
-| **Shift+F6** | F8 | Never wanted (on/off) |
-| **Shift+F10** | F9 | God mode (on/off; the key is still `invincible` in the ini) |
-| **F10** | F10 | Spawn companion (a ped 3 m ahead, facing you; copies a nearby ped or you, or `companion` in the ini) |
-| **F11** | F11 | Spawn prop (on the ground 2 m ahead; copies a nearby prop, or `prop` in the ini) |
-| **F12** | F12 | Inspect: what the trainer sees, into the log |
-| **Shift+F12** | Shift+F12 | What am I looking at (a line probe up to 60 m; the result is in the footer and the log) |
-
-## What's in the menu
-
-Nine icon tabs (Pixel's Afterimage layout): **Player**, **Character**, **Weapons**, **Vehicles**, **Boats**,
-**Aircraft**, **Teleport**, **World**, **Settings**.
-
-| Page | Rows |
-|---|---|
-| Player | Heal, God mode, Infinite ammo, Infinite stamina, Fast run, four proofs, No ragdoll, Wanted level (0-6), Clear wanted level, Never wanted; **Character** (any of 860 peds, type to filter; Jason, Lucia, Mandy and Yourself first); Relationship status and Criminal status (1-4, or leave them to the story). v0.4.0: Invisible, Police ignore you, Everyone ignores you, Super jump, Noclip, Freeze in place, Breathe underwater, Refill vitals and armour, Explosive bullets, One-shot kills; **Attributes** (Lucia's and Jason's Health, Stamina, Melee, Focus ranks); **Money (ONLINE/RISKY)**, off unless the ini allows it |
-| Vehicles | Current vehicle: Repair & clean, **Flip upright**, Boost, Invincible vehicle, Engine, More power, **More vehicle options** (v0.4.0: fix tyres, bulletproof tyres, auto-repair, invisible, seatbelt, doors open/shut/lock/unlock, lights, windows, jump, instant stop, power 1-50x, top speed limit, dirt, get in the nearest, explode, **NOS** (hold Left Shift; strength 1-10), **JUGGERNAUT** (strength 1-10), **Customize**: nitrous; Max all, Wheels, colours, random/stock, tint, Neon front/sides/rear, Neon colour and Light colour are dimmed, see below); then land models (type to filter). Boats and Aircraft are their own tabs. |
-| Weapons | **Give as pickups** toggle (kept in `ghst-trainer.ini`), Give loadout (F6), v0.4.0's four cheat weapon sets (basic, gunslinger, heavy, stealth), then 57 weapons by group (type to filter) |
-| Teleport | Teleport to waypoint, save / load / forward 10 m; v0.4.0: forward 50 m, up / down 10 m, into the nearest vehicle, to / bring the other protagonist, two more save slots |
-| World | **Traffic and people** (v0.4.6: Game's own, Off (cleared), Low, Medium, High), Morning / Noon / Evening / Night, Freeze time, Weather (15 types, plus Extra sunny, Foggy, Smog and Windy where the game's table has them; Natural, Freeze), Slow motion, Time of day, Inspect, Clear area (ambient traffic and people within 60 m), Skip mission, Skip checkpoint on fail, Skip cutscene, **Allow mission script patches** (the same switch as in Settings), Spawn companion (F10), Spawn prop (F11), What am I looking at (Shift+F12); v0.4.0: Sunrise, Traffic and People density, No NPCs, No random cops / trains / boats, People flee, Gravity, Rain, Wind, Clear screen effects, Stop camera shake, Next radio track, **Info** (position, speed, health, wanted level, updates per second in the footer) |
-| Settings | Menu size, Menu side (top right by default), Panel opacity (90% default, 80-100%), Motion, **Allow mission script patches** (off by default), Star badges (the legend), Hotkeys, About |
-
-**Stars.** A small star after a row's name, and on its tab (Settings > Stars shows the legend). Any can combine:
-
-| Star | Meaning |
-|---|---|
-| Green | New, and what it calls was checked (a native of the game's table, or a unit test). |
-| Orange | New or changed, and still to be tried in the game. |
-| Red | Broken: it failed or crashed in the game. |
-| Grey | Pending: waiting on something (a dimmed row waiting for a verified native, or a feature not built yet). |
-
-Every row, tab, option or label GHST adds or changes gets its stars in that release. v0.4.0's stars are still on its
-rows. v0.4.5 adds: God mode (orange), Set cash and the four neon rows (green; Set cash orange, the neon rows grey),
-Light colour (red and grey), Add money, Amount and Stars (orange). v0.4.6 adds: Traffic and people (green and orange);
-Traffic density (green and orange); Pedestrian density, No NPCs, JUGGERNAUT and JUGGERNAUT strength (orange). Nothing
-else about the look changed.
-
-Every row is done by the game's own code, on the game's own thread, in one of three ways:
-
-- **the game's script natives**, found by their handlers in any build: invincibility, stamina, proofs, ragdoll,
-  the vehicle's engine, power and invincibility, teleports, and every v0.4.0 row (each hash and argument count
-  checked against ViceHook's copy of the NativeDB, `data/natives-1794606036.json`, and cited in
-  `crates/ghst-trainer/src/game_actions/nat.rs`); heal and the wanted level now try natives first;
-- **the game's cheat system and functions found by byte patterns** (Mandy's): heal, wanted level, time, weather,
-  vehicle spawns;
-- **VIper's engine sites**: VIper's addresses for the 1.0.2.1 executable, used only where VIper's own bytes are
-  found (at VIper's address, or for long patterns, once anywhere else): infinite ammo, fast run, weapons, repair,
-  boost, waypoint, slow motion.
-
-A row that can't work in your run stays on its page, **dimmed**, and the line at the bottom of the menu says why
-(a native or a site not found in your build, no player yet, not in a vehicle). The same reasons are in the log.
-
-To list more vehicles first on the Vehicles tab, copy `ghst-trainer-vehicles.example.txt` to
-`ghst-trainer-vehicles.txt` beside the DLL and put one model name on each line.
-
-## The log
-
-`ghst-trainer.log` is written beside the DLL each time you play. It lists the hotkeys, how many of the game's code
-sites and of VIper's engine sites were found (and for each one missing, why), which natives were found, every
-VIper row as on or DIMMED with the reason, and every action you asked for. If something stays dimmed, look here
-first.
-
-Start-up lines begin with `init:`. They cover:
-- each image the loader maps (`darner-image-*.dll` from Darner, `victory-image-*.dll` from VIctory) and which
-  loader mapped it;
-- which image was chosen as the game, and why (it holds the game's cheat input function);
-- when the hook went in, each scan and its result;
-- a line every 30 s while the game rows are not ready yet;
-- whether the game has a player yet.
-
-Until the game rows are ready, each one names the step that is missing:
-
-| Step | Message |
-|---|---|
-| 1 | No `darner-image-*.dll` or `victory-image-*.dll` among the modules loaded yet |
-| 2 | None of the loader's images holds the game's cheat input function |
-| 3 | Scanning for the game's code, or "scan failed: ..." with what was missing |
-| 4 | The game hasn't run its update through the hook yet (still loading) |
-| In the world | Everything works, but the game has no player yet (loading screen, menu or cutscene) |
-
-## Settings (environment variables, all optional)
-
-| Variable | Effect |
-|---|---|
-| `VICTORY_TRAINER=0` | The DLL does nothing at all |
-| `VICTORY_TRAINER_OPEN=1` | The menu starts open |
-| `VICTORY_TRAINER_ACTIONS=0` | The menu opens, but the game's code is left alone (every game row dimmed) |
-| `VICTORY_TRAINER_RUN="<s>:<cmd>;..."` | Commands at set times, for tests without a keyboard: `info`, `cheat <n>`, `wanted <n>`, `time <h> [m [s]]`, `hours <±n>`, `pause <0/1>`, `weather <n/name/free/freeze>`, `spawn <model>`, `god <0/1>`, `teleport <x> <y> <z>` |
-
-## What it changes, and what it doesn't block
-
-- **The game's code:** one call (the game's own cheat-input function, once a frame) goes through the trainer,
-  which calls that function first, whatever else happens. That is all that is written to the game's code.
-- **Loading:** the trainer watches DLL loads (`LdrRegisterDllNotification`) for VIctory's images. VIctory maps the
-  game's executable and the game's own DLLs all as `victory-image-<hash>.dll` with the DLL flag set, so the game is
-  told apart by its cheat input function being in it. Under the loader lock only that one call is found and
-  redirected (no scan at all in VIper's build; one pattern otherwise); every other scan runs on its own thread
-  afterwards, so no other mod or DLL waits on it. A watchdog thread also looks through the modules already loaded
-  (at once, then every 2 s) in case the game was mapped before the trainer or the notification missed it, and runs a
-  failed scan again every 5 s (12 times at most).
-- **Input:** `GetAsyncKeyState` and `XInputGetState` in VIctory's import table go through the trainer, which calls
-  what the slot held before (VIctory's, or another mod's hook) and only hides the menu's keys and buttons while
-  the menu is open. Hotkeys are only read, never hidden.
-- **The window:** the menu is drawn in its own layered, transparent, click-through, no-activate tool window at the
-  top right, shown only while the menu is open and the game is in front. It never takes focus or clicks.
-
-## Running it with other menus
-
-Don't run GHST beside ViceHook/ViceMenu, gta6master, or Leila's menu: they hook the same script update and set the
-same states (wanted level, invincibility, vehicle states) every frame, so they fight over them. One trainer at a time.
-
-## Known risks
-
-- **Money (ONLINE/RISKY)** is off unless `money = yes` is under `[risky]` in `ghst-trainer.ini`. It calls three
-  functions of the 1.0.2.1 executable at fixed offsets (gta6master's way: the inventory's own reward), adds at most
-  $100,000 per batch, reads the balance back after each, and stops if it does not move within 5 s. The game caps
-  carried cash at $20,000: GHST only adds what fits (asking for $10M with $15,000 carried adds $5,000), refuses at
-  once when you are at the limit, and stops as soon as the balance reaches it. GHST does not change the limit
-  itself: no source it may use says where 1.0.2.1 keeps it. The row is also
-  dimmed unless all of these hold:
-  - the executable's timestamp is 1.0.2.1's;
-  - each address is a function's start. That means it is in code and either an entry of the unwind table starts
-    there, or it is a leaf function. A leaf function is inside no entry, 16-byte aligned, right after padding or an
-    entry's end, and isn't padding itself. Leaf functions have no entry, which is why v0.4.1 refused +0x2ede700.
-  - the request's table lies in a data section.
-
-  gta6master checks only that the address is in executable memory, and it catches crashes, which GHST can't.
-  GHST's checks are stricter than that, but they are still not a check of the functions' bytes, so a wrong call
-  would crash the game. It changes your save. Every check, including the bytes at each address, is in the log
-  (`money gate:` lines).
-- **Set cash past $20,000 (RISKY)** writes the cash item's amount in memory instead of asking the game
-  (KillianG/gta6-mod-sdk's way, MIT). Back up your save before using it. It is off unless `money = yes`, and dimmed
-  unless the Money gate above passes **and** all eleven functions it uses begin with KillianG's 12-byte signatures
-  for 1.0.2.1 (`set cash gate:` lines in the log). It works only as Jason or Lucia (a stand-in for story mode:
-  this build has no native that says whether the game is online). Before writing, three readings must agree: the
-  item's amount, the game's balance (+0xb1ef00) and the game's cash (+0xb7c9e0); otherwise nothing is written.
-  Reads of the game's objects cannot crash (they go through `ReadProcessMemory`), but the game's functions are
-  called directly, so a wrong function would still crash. Unknown in game: whether the game keeps more than
-  $20,000, takes it in purchases, saves it, or resets it. The HUD may show the new amount only after the next
-  purchase. The log shows the amount before, right after and 5 s later.
-- Customize: this game's native table has no vehicle colour, mod, tint or wheel natives, so Max all, Wheels,
-  Primary/Secondary colour, Random custom, Stock and Window tint are **dimmed** ("Not in this game"). Nitrous
-  (gta6master's part hash and fill native) is a native of lower confidence; test it.
-  **Neon front, Neon sides, Neon rear and Neon colour** (v0.4.5) are dimmed too: the table has no native that turns a
-  neon zone on or sets its colour (only `SUPPRESS_NEONS_ON_VEHICLE`, which hides neons), and no trainer we may read
-  has one. v0.4.2's single Neon row called that native, which cannot turn a neon on. Its "Light colour" row set the
-  **headlight** colour through `_SET_LIGHTS_COLOR_FOR_ENTITY` (the NativeDB only guesses it), and the game crashed
-  after its fifth use (log, 1692.9 s), so it is dimmed and calls nothing until a native is verified.
-- **Traffic and people** (v0.4.6) sets both densities every update (Low 25%, Medium 50%, High 150%; the two sliders
-  below it are used only on "Game's own", and only while No NPCs is off). **Off (cleared)** sets both to 0 and once
-  calls `CLEAR_AREA` within 50 m with flag `0x0B5C0583` (fro-trainer saw that flag remove vehicles in game; ViceMenu's
-  flag 0 cleared nothing). Whether people in that radius also go is not confirmed. Cars and people further away, or
-  already spawned, go only as the game removes them, and parked cars in range may go too. No NPCs still forces both
-  densities to 0. Not tried in game.
-- JUGGERNAUT makes your vehicle invincible and throws vehicles within about 8 m away from it (four probes around
-  it, mission vehicles left alone, each car at most once every 15 updates), and gives your speed back if a hit
-  slowed you. v0.4.6: each car is woken (`ACTIVATE_PHYSICS`) before it is pushed, because a body at rest ignores
-  pushes (VIper's `Entity::activate_physics` doc, `query.rs:126-129`); v0.4.2 pushed parked and idle cars without
-  waking them, and every failure was swallowed without a log line. The log now shows the first 8 pushes and the first
-  8 failures (`juggernaut:` lines). Not tried in game. People are not thrown (there is no ped list without the game's pools). Turning it off makes the
-  vehicle damageable again.
-- NOS adds forward speed while you hold Left Shift (`nos_key` in the ini), up to 90 m/s.
-- Attributes set the ranks through gta6master's natives; the menu shows the last value you set, not a value read
-  from the game.
-- Heal sets your health to the most and fills the six vitals with natives, then runs the game's health cheat only
-  if the health is still short. The log says which way ran, with the health before and after.
-- The wanted rows use natives first (clear, then raise to the level with the cap at 6) and the game's own function
-  if the level did not take. With Never wanted on, the most stars is set to 0; turning it off sets it back to 6.
-  Setting a level while Never wanted is on says so in the footer.
-- Vehicles are now spawned about 2 s after the press: the model is requested first (`REQUEST_MODEL`), so a model
-  not yet in memory still spawns.
-- When VIper's engine site for Infinite ammo, Fast run, Slow motion, Boost, Flip upright or Repair is not found, the
-  row now uses ViceMenu's natives instead of staying dimmed (the log says which).
-
-- **Don't use the Time rows while the game is still loading** (before you're in the world).
-- VIper's engine sites are for the 1.0.2.1 executable. In another build only the long ones are looked for
-  elsewhere; the rest stay dimmed.
-- Invincibility and the Player toggles are re-applied every 60 game updates (a new character after dying or
-  switching starts without them).
-- Teleport to waypoint reads the waypoint two ways: VIper's waypoint manager, and the map's waypoint place found by
-  KillianG/gta6-mod-sdk (1.0.2.1 only). The second keeps the last waypoint placed, so after you remove a waypoint it
-  can still take you there unless the game's `IS_WAYPOINT_ACTIVE` says none is set. Every attempt logs all the raw
-  values (`teleport: waypoint reads:`).
-- Teleport to waypoint takes your vehicle (with you in it) if you're in one, else you. It holds you high above the
-  waypoint while the game loads the ground there (up to about 5 s), then sets you 1 m above the first surface a
-  downward probe finds, which under a bridge or in a building is the deck or the roof. If the ground doesn't load in
-  time you're set on the terrain height map instead.
-- A spawned vehicle is found the moment it is in the world, settled on its wheels by the game's own function, and
-  set down onto the ground if it is still more than 1.5 m up. If it doesn't show up within about 5 s, it is left
-  where the game put it (the log says so).
-- Boats spawn only with open water within 40 m of you; otherwise they're refused and the menu says why. The game
-  still spawns a boat next to you first; it's moved onto the water the moment it shows up, so a big one can appear
-  beside you for a frame. On a narrow or shallow shore a big boat can sit on the bottom.
-- Aircraft (except the Dodo and the Sea Sparrow, which float) aren't spawned while you're on the water.
-- The Boats and Aircraft lists are picked by hand from the model names (the game's table has no class); a boat or
-  aircraft not on them stays in the main list and spawns as before.
-- In true exclusive fullscreen the menu wouldn't show, but VIctory only uses windowed and borderless modes.
-- Pad buttons are hidden from the game only on the XInput path. With `VICTORY_GAMEPAD_SHIM=1` or a PlayStation pad
-  (read over HID), the d-pad, A and B still reach the game while the menu is open.
-- While the menu is open, VIctory's own F1 and F3 menus don't get the arrow keys either (press F1 to close GHST's
-  menu first).
-- Character swap is on foot only. It requests the model and waits up to about 5 s; if the model does not load, the
-  menu says so and nothing is changed. "Yourself" is the model recorded on the first successful swap in that run
-  (not a saved outfit). VIper's spawn-a-ped-and-`CHANGE_PLAYER_PED` path is not used: the param block for
-  `CREATE_PED_FROM_PARAMS` (used for companions). The game's `SET_PLAYER_MODEL` is used instead so a failed
-  swap cannot leave a second ped in the world.
-- "Give as pickups" adds the weapon as usual, then equips it and calls `DROP_PED_WEAPON`, so it lands at your feet
-  (not a guaranteed point in front of you). `CREATE_PICKUP` is not used: its hashes are not known, and a wrong call
-  can crash.
-- Flip upright sets the vehicle's current heading again (VIper's way of righting it) and then places it on the ground.
-- Clear area deletes only ambient peds and vehicles within 60 m (not you, not a mission's entities, at most 30
-  vehicles and 10 people per press, as VIper does). Repeat in a crowded area.
-- Spawn companion uses VIper's `CREATE_PED_FROM_PARAMS` path once the model is loaded (up to about 5 s). Spawn prop
-  copies a nearby prop's model (or `prop` in the ini) and places it on the ground; props are not streamed through
-  model requests.
-- Skip mission and Skip checkpoint on fail patch story-script bytecode, as VIper does. They are **off until you
-  turn on Allow mission script patches** in Settings (or `mission_patches = yes` in the ini), because that can
-  clash with other mods. Skip mission restores the bytes after a short delay. Skip checkpoint is re-applied while
-  the toggle stays on (mission scripts reload on retry). If the bytecode does not match this build, the menu says
-  so and nothing is written.
-- Skip cutscene uses VIper's cutscene manager path (the same as holding the skip button). If nothing could be skipped
-  and mission script patches are allowed, it marks the scene skippable and tries again (VIper's force path).
-- Skip checkpoint on fail stays on while no mission is loaded and says it is waiting; it is applied when a
-  mission's scripts load.
-- Relationship and criminal status are the game's own script commands (tiers 1-4). A pinned level is re-applied
-  about every 2 s. If the story has locked or broken the relationship, the menu says so.
-
-## Status
-
-v0.4.1 makes GHST work under Darner. Darner names its copy of the game `darner-image-*.dll`, so v0.4.0 never found
-the game there and its game rows stayed on "Not yet". The "Not yet" lines now name the missing step. Nothing else
-changed, and it hasn't been tried in the game under Darner yet.
-
-Written against VIctory-NVIDIA commit `c71899d9e862e1f3b1383f78b7f5cc42a2c2a9cf` (image loading rechecked against `5fabb46e`) and VIper's `viper-layout` for the
-1.0.2.1 executable. The unit tests and the Windows build run in CI on every push. The game actions follow Mandy's
-(tested in Mandy's runtime) and VIper's runtime; this DLL itself hasn't been played in the game by its authors
-yet, so the VIper rows are untested in-game here. acedeeno confirmed v0.2.3's waypoint teleport in the game.
-
-v0.4.0 adds about 90 rows done with the game's natives (see the table above), money (off by default), and fixes:
-Allow mission script patches did nothing in Settings (so Skip mission and Skip checkpoint stayed dimmed); Heal only
-ran the health cheat; the wanted rows needed four code sites and stopped at 5 stars; vehicles spawned before their
-model was loaded; No ragdoll and the repair's clean called the wrong natives (VIper's hashes are other natives in the
-NativeDB). The full list is in the v0.4.0 release notes. None of v0.4.0 has been tried in the game by its authors
-yet: orange-starred rows especially need testing. A preview with the badges is at `design/ui-v0.4.0-preview.png`.
-
-v0.3.1 paints Pixel's Afterimage look (`design/ui-v0.3.md`, `Theme::CURRENT`) and ports the remaining VIper trainer
-rows that were dimmed in v0.3.0: relationship, criminal, clear area, companion, prop, look-at, skip mission, skip
-checkpoint, and skip cutscene, from VIper's source with the 1.0.2.1 sites, failing safe (log and footer, no crash).
-Skip mission and skip checkpoint stay opt-in (`Allow mission script patches`, off by default). VIper's example
-trainer has no noclip or super-jump; those were not invented. Character still uses `SET_PLAYER_MODEL` (see Known
-risks). A Dots-font preview of the menu is at `design/ui-v0.3.1-preview.png` (Windows uses Segoe UI Black).
-
-v0.3.0 adds a Character page for any ped in the NativeDB list (searchable), a Weapons "Give as pickups" toggle
-persisted in `ghst-trainer.ini`, Flip upright, and type-to-filter on the long lists. The look was collected
-in one `Theme` type so this cut could swap it; v0.3.0 itself did not restyle (the spec arrived after that tag).
-
-v0.2.3 fixes Teleport to waypoint saying "there is no waypoint on the map" with a waypoint set: in v0.2.1's log VIper's
-waypoint manager was there but its blip and set flag read 0. It now falls back on the map's waypoint place
-(gta6-mod-sdk's address for this build) and logs every value it reads. Boats and aircraft have their own pages, and
-boats spawn only on water near you.
-
-v0.2.2 puts spawned vehicles on the ground and redoes Teleport to waypoint as VIper's runtime does it (see Known
-risks); both log each step (`spawn:` and `teleport:` lines).
-
-v0.2.1 fixes v0.2.0's game rows staying on "Not yet: the title has not been mapped (still starting)": VIctory sets the
-DLL flag on its copy of the game's executable (`crates/victory-loader/src/prepare.rs`), and v0.2.0 (like every
-earlier version) skipped every image with that flag, so the game was never looked at. It also cleans the vehicle
-list: NativeDB's name table matched some models to social-media handles, lines of dialogue or descriptions, and had
-rows that aren't vehicles; those names are replaced or the rows dropped (`tools/vehicle_catalog.py`).
-
-## Building
-
-```
-cargo test --workspace
-cargo build --release --target x86_64-pc-windows-msvc -p ghst-trainer
+```text
+ghst-trainer.dll
+ghst-trainer.ini                 ready-to-use defaults
+ghst-trainer.example.ini         configuration reference
+README.md / README.zh-CN.md
+LICENSE / NOTICE.md / THIRD_PARTY.md / LICENSE-pinyin.txt
+SHA256SUMS.txt
 ```
 
-The DLL is `target/x86_64-pc-windows-msvc/release/ghst_trainer.dll`. Rename it to `ghst-trainer.dll`.
+A matching source ZIP is attached separately. GitHub's “Code → Download ZIP” contains source, not a compiled DLL. If no release exists yet, use a successful Actions artifact (usually requires login) or build locally.
 
-| Crate | What it is |
+## Install on Darner
+
+1. Exit the game and Darner.
+2. Press Win+R and open `%LOCALAPPDATA%\darner\mods`. Create `mods` if needed.
+3. Copy `ghst-trainer.dll` and `ghst-trainer.ini` there. Keep the supplied license notices.
+4. Launch Darner normally, enter the game and press **F4**.
+
+```text
+%LOCALAPPDATA%\darner\mods\
+  ghst-trainer.dll
+  ghst-trainer.ini
+```
+
+The loader should report GHST loaded. Check `ghst-trainer.log` beside the DLL for diagnostics. Do not place the DLL inside game content archives.
+
+## Install on Larp
+
+1. Exit the game and Larp.
+2. Locate the runner, commonly `Larp\bin\larp.exe`.
+3. Copy `ghst-trainer.dll` and `ghst-trainer.ini` into **`Larp\mods`**:
+
+```text
+Larp\
+  bin\larp.exe
+  mods\
+    ghst-trainer.dll
+    ghst-trainer.ini
+```
+
+4. Start Larp normally, enter the game and press **F4**.
+
+Larp v1.1.8 source scans the parent-of-EXE-directory's `mods`, the EXE directory's `mods`, then `%LOCALAPPDATA%\larp\mods`. The last path is an alternative for nonstandard layouts. Choose one location; remove stale/renamed duplicate GHST DLLs. `LARP_NO_MODS=1` disables mod loading. Sharing Darner save data does not imply sharing its mod directory.
+
+## Menu and gameplay controls
+
+These are this derivative's **compiled defaults and packaged configuration**. An existing INI overrides defaults: review `[keys]` and restart after upgrading.
+
+| Keyboard | Controller | Action |
+|---|---|---|
+| F4 | RB + d-pad left | Open / close menu |
+| Up / Down or numpad 8 / 2 | d-pad up / down | Move selection |
+| Left / Right or numpad 4 / 6 | d-pad left / right | Change value; page through long lists |
+| Enter or numpad 5 | A | Select / toggle |
+| Tab or numpad 9 | RB on release | Next tab |
+| Shift+Tab or numpad 7 | LB | Previous tab |
+| Backspace or numpad 0 | B | Delete last search character; back when empty |
+| Ctrl+F on searchable pages | — | Open IME-capable search dialog |
+| F1 / F10 | — | Yield input to host menus |
+| — | Y | Jump to next initial-letter group |
+
+| Action hotkey | Action |
 |---|---|
-| `crates/leonida-menu` | The menu: VIper's pages and hotkeys on Mandy's menu, `ghst-trainer.ini`, painting (no platform code except fonts and polling) |
-| `crates/leonida-sites` | Finding the game's code: byte patterns, native handlers, VIper's engine sites, PE headers (no platform code) |
-| `crates/ghst-trainer` | The DLL: `DllMain`, the key filter, the hook, the overlay window, the game actions and VIper's rows |
+| Ctrl+1 | Spawn configured vehicle (default `sanchez`) |
+| Ctrl+2 | Give configured weapons |
+| Ctrl+3 | Clear wanted level |
+| Ctrl+4 | Toggle never wanted |
+| Ctrl+5 | Toggle invincibility |
+| Ctrl+6 | Spawn companion |
+| F11 | Spawn prop |
+| F12 | Inspect state and write log |
+| Shift+F12 | Inspect the object you are looking at |
 
-## License
+Use **top-row digits**, not numpad digits. Modifiers must match exactly. Action bindings can be changed or set to `off` in `[keys]`. Menu-reserved keys and F1/F2/F3/F7/F8/F9/F10/`[`/`]` are refused even with Ctrl.
 
-GPL-3.0-or-later; see [LICENSE](LICENSE). See [NOTICE.md](NOTICE.md) and [THIRD_PARTY.md](THIRD_PARTY.md) for credits and what was copied from where.
+**Larp conflicts:** F5 toggles forced on-foot mode (which can disable vehicle W/S), F6 toggles mouse capture, and F10 opens settings. Do not restore old GHST F5/F6 bindings. When using WorldSmith too, F2 for its menu and F3 for its prompt action are suggested settings; GHST does not configure WorldSmith automatically.
+
+Search pages capture letters/digits, including WASD. Close the menu before controlling your character. Action hotkeys do not suppress the same keys in the game or other mods.
+
+## Chinese and pinyin search
+
+On a searchable vehicle, weapon or character page:
+
+- Type full pinyin or initials directly, e.g. `jingche` / `jc` for a matching “警车” label.
+- Press **Ctrl+F**, type with a Chinese IME or paste text. After selecting an IME candidate, press **Enter** again to apply. **Esc** cancels.
+- Apply an empty dialog to clear the filter; Backspace in the menu deletes one character.
+- Pinyin uses dictionary-default pronunciations, without contextual disambiguation of polyphonic characters. Search matches actual names, not arbitrary synonyms.
+
+## Update, uninstall and troubleshooting
+
+Exit before updating; back up the old DLL/INI, replace the DLL and merge settings as needed. Replacing a DLL does not rewrite old hotkeys in an existing INI. To uninstall, remove the GHST DLL; optionally remove its INI and log. No save changes are needed.
+
+- No F4 menu: verify the loading path, a single GHST copy, enabled mods, `ghst-trainer.log` and runner logs.
+- WASD stops while browsing: searchable pages capture letters; close the menu with F4.
+- Old hotkeys still fire: inspect the INI beside the loaded DLL, then restart.
+- A feature is unavailable: upstream unverified/pending entries remain; not every menu entry is fully working.
+
+## Build and publish
+
+Windows x64, Rust stable and Visual Studio C++ Build Tools (MSVC and Windows SDK):
+
+```powershell
+cargo +stable test --workspace --locked
+cargo +stable build --release --locked --target x86_64-pc-windows-msvc -p ghst-trainer
+```
+
+Output: `target\x86_64-pc-windows-msvc\release\ghst_trainer.dll`; rename it to `ghst-trainer.dll` for installation. If `CARGO_TARGET_DIR` is set, use that directory instead.
+
+Actions runs tests, Clippy, builds and packaging on main pushes, PRs or manual dispatch. Pushing a new tag such as `v0.4.6-cn.1` publishes a Release with the DLL, installation ZIP, matching source ZIP and SHA-256 checksums. Use a new tag; do not move upstream tags. Distribute binaries through Releases rather than committing them to source history.
+
+## License and attribution
+
+Original project: [yrndeen/ghst-trainer](https://github.com/yrndeen/ghst-trainer). Original author and contributor notices are retained. See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [THIRD_PARTY.md](THIRD_PARTY.md). The pinyin dependency is MIT licensed; its full notice is in `LICENSE-pinyin.txt`. Distribute the matching complete source and build files with each binary release.

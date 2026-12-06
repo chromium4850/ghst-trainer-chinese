@@ -149,42 +149,42 @@ pub struct Action {
 pub const ACTIONS: [Action; 9] = [
     Action {
         name: "spawn_vehicle",
-        default: Chord::key(0x74),
+        default: Chord { vk: b'1', shift: false, ctrl: true, alt: false },
         viper: "F5",
         item: "hotkey.spawn_vehicle",
         toggle: false,
     },
     Action {
         name: "give_weapons",
-        default: Chord::key(0x75),
+        default: Chord { vk: b'2', shift: false, ctrl: true, alt: false },
         viper: "F6",
         item: "weapons.loadout",
         toggle: false,
     },
     Action {
         name: "clear_wanted",
-        default: Chord::shift(0x74),
+        default: Chord { vk: b'3', shift: false, ctrl: true, alt: false },
         viper: "F7",
         item: "player.clear_wanted",
         toggle: false,
     },
     Action {
         name: "never_wanted",
-        default: Chord::shift(0x75),
+        default: Chord { vk: b'4', shift: false, ctrl: true, alt: false },
         viper: "F8",
         item: "player.never_wanted",
         toggle: true,
     },
     Action {
         name: "invincible",
-        default: Chord { vk: 0x74, shift: true, ctrl: true, alt: false },
+        default: Chord { vk: b'5', shift: false, ctrl: true, alt: false },
         viper: "F9",
         item: "player.god",
         toggle: true,
     },
     Action {
         name: "spawn_companion",
-        default: Chord { vk: 0x75, shift: true, ctrl: true, alt: false },
+        default: Chord { vk: b'6', shift: false, ctrl: true, alt: false },
         viper: "F10",
         item: "world.companion",
         toggle: false,
@@ -366,8 +366,8 @@ mod tests {
         // VIper's keys where they are free; F7, F8, F9 moved.
         assert_eq!(
             b.describe(),
-            "F5 spawn_vehicle, F6 give_weapons, Shift+F5 clear_wanted, Shift+F6 never_wanted, \
-             Ctrl+Shift+F5 invincible, Ctrl+Shift+F6 spawn_companion, F11 spawn_prop, F12 inspect, Shift+F12 look"
+            "Ctrl+1 spawn_vehicle, Ctrl+2 give_weapons, Ctrl+3 clear_wanted, Ctrl+4 never_wanted, \
+             Ctrl+5 invincible, Ctrl+6 spawn_companion, F11 spawn_prop, F12 inspect, Shift+F12 look"
         );
         for vk in VICTORY_KEYS {
             assert!(
@@ -389,7 +389,7 @@ mod tests {
         );
         assert!(b.set("inspect", "F4").unwrap_err().contains("menu"));
         assert!(b.set("inspect", "Num8").unwrap_err().contains("menu"));
-        assert!(b.set("inspect", "F6").unwrap_err().contains("give_weapons"));
+        assert!(b.set("inspect", "Ctrl+2").unwrap_err().contains("give_weapons"));
         assert!(b.set("nothing", "F6").is_err());
         assert_eq!(b, Bindings::default(), "refused values change nothing");
         b.set("inspect", "Ctrl+I").unwrap();
@@ -412,13 +412,15 @@ mod tests {
         let mut h = Hotkeys::default();
         let names = |v: Vec<Action>| v.iter().map(|a| a.name).collect::<Vec<_>>();
         assert!(h.step(&b, held(&[])).is_empty());
-        assert_eq!(names(h.step(&b, held(&[0x74]))), ["spawn_vehicle"]);
-        assert!(h.step(&b, held(&[0x74])).is_empty(), "held: no repeat");
+        assert_eq!(names(h.step(&b, held(&[VK_CONTROL, b'1']))), ["spawn_vehicle"]);
+        assert!(h.step(&b, held(&[VK_CONTROL, b'1'])).is_empty(), "held: no repeat");
         assert!(h.step(&b, held(&[])).is_empty());
-        // Shift+F5 is clear_wanted, not spawn_vehicle as well.
-        assert_eq!(names(h.step(&b, held(&[VK_SHIFT, 0x74]))), ["clear_wanted"]);
+        // Ctrl+3 clears wanted without also spawning a vehicle.
+        assert_eq!(names(h.step(&b, held(&[VK_CONTROL, b'3']))), ["clear_wanted"]);
         assert!(h.step(&b, held(&[])).is_empty());
-        // Ctrl+F5 is nothing bound.
+        assert!(h.step(&b, held(b"1")).is_empty());
+        assert!(h.step(&b, held(&[VK_CONTROL, VK_SHIFT, b'1'])).is_empty());
+        // Legacy F5 chords are no longer bound.
         assert!(h.step(&b, held(&[VK_CONTROL, 0x74])).is_empty());
         // Other keys (W, the arrows, F7) are nothing to the hotkeys.
         assert!(h.step(&b, held(&[b'W', 0x26, 0x76])).is_empty());

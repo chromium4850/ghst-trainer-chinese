@@ -1277,7 +1277,7 @@ mod tests {
             b.set("settings.hotkeys", Value::None)
                 .unwrap()
                 .unwrap()
-                .contains("Ctrl+Shift+F5 invincible")
+                .contains("Ctrl+5 invincible")
         );
     }
 
